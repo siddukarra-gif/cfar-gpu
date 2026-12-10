@@ -1,0 +1,48 @@
+Generating SQLite file C:\Builds\cfar-runs\nsys\cfar_2048.sqlite from C:\Builds\cfar-runs\nsys\cfar_2048.nsys-rep
+Processing [C:\Builds\cfar-runs\nsys\cfar_2048.sqlite] with [C:\Program Files\NVIDIA Corporation\Nsight Systems 2026.5.2\target-windows-x64\reports\cuda_gpu_kern_sum.py]... 
+
+ ** CUDA GPU Kernel Summary (cuda_gpu_kern_sum):
+
++----------+-----------------+-----------+------------+------------+----------+----------+-------------+------------------------------------------------------------------------------------------------------+
+| Time (%) | Total Time (ns) | Instances |  Avg (ns)  |  Med (ns)  | Min (ns) | Max (ns) | StdDev (ns) |                                                 Name                                                 |
++----------+-----------------+-----------+------------+------------+----------+----------+-------------+------------------------------------------------------------------------------------------------------+
+|     96.4 |       140364459 |         4 | 35091114.8 | 35980503.5 | 31063326 | 37340126 |   2761552.2 | cfar::<unnamed>::osKernel(const float *, unsigned char *, int, int, cfar::<unnamed>::DevWindow, int… |
+|      2.1 |         3041199 |         4 |   760299.8 |   760388.0 |   745443 |   774980 |     14297.7 | cfar::<unnamed>::caNaiveKernel(const float *, unsigned char *, int, int, cfar::<unnamed>::DevWindow… |
+|      1.5 |         2225740 |         4 |   556435.0 |   556867.0 |   542147 |   569859 |     15251.5 | cfar::<unnamed>::caTiledKernel(const float *, unsigned char *, int, int, cfar::<unnamed>::DevWindow… |
++----------+-----------------+-----------+------------+------------+----------+----------+-------------+------------------------------------------------------------------------------------------------------+
+
+Processing [C:\Builds\cfar-runs\nsys\cfar_2048.sqlite] with [C:\Program Files\NVIDIA Corporation\Nsight Systems 2026.5.2\target-windows-x64\reports\cuda_gpu_mem_time_sum.py]... 
+
+ ** CUDA GPU MemOps Summary (by Time) (cuda_gpu_mem_time_sum):
+
++----------+-----------------+-------+-----------+-----------+----------+----------+-------------+------------------------------+
+| Time (%) | Total Time (ns) | Count | Avg (ns)  | Med (ns)  | Min (ns) | Max (ns) | StdDev (ns) |          Operation           |
++----------+-----------------+-------+-----------+-----------+----------+----------+-------------+------------------------------+
+|     77.3 |        17858744 |    12 | 1488228.7 | 1442855.0 |  1390503 |  1921705 |    143898.3 | [CUDA memcpy Host-to-Device] |
+|     22.7 |         5233275 |    12 |  436106.3 |  401714.0 |   375778 |   552450 |     65460.9 | [CUDA memcpy Device-to-Host] |
++----------+-----------------+-------+-----------+-----------+----------+----------+-------------+------------------------------+
+
+Processing [C:\Builds\cfar-runs\nsys\cfar_2048.sqlite] with [C:\Program Files\NVIDIA Corporation\Nsight Systems 2026.5.2\target-windows-x64\reports\cuda_api_sum.py]... 
+
+ ** CUDA API Summary (cuda_api_sum):
+
++----------+-----------------+-----------+------------+------------+----------+-----------+-------------+-------------------------+
+| Time (%) | Total Time (ns) | Num Calls |  Avg (ns)  |  Med (ns)  | Min (ns) | Max (ns)  | StdDev (ns) |          Name           |
++----------+-----------------+-----------+------------+------------+----------+-----------+-------------+-------------------------+
+|     52.3 |       173047350 |        24 |  7210306.3 |  1477354.0 |  1063601 |  38261594 |  13204577.0 | cudaMemcpy              |
+|     46.8 |       155108149 |         2 | 77554074.5 | 77554074.5 |    76057 | 155032092 | 109570463.1 | cudaMalloc              |
+|      0.4 |         1424896 |        12 |   118741.3 |    34547.5 |    20275 |    924043 |    255065.7 | cudaLaunchKernel        |
+|      0.2 |          641668 |        48 |    13368.1 |     7176.5 |     3257 |     40855 |     11351.6 | cudaEventRecord         |
+|      0.1 |          316384 |         1 |   316384.0 |   316384.0 |   316384 |    316384 |         0.0 | cuLibraryLoadData       |
+|      0.1 |          231757 |        12 |    19313.1 |      654.0 |      221 |    224872 |     64734.6 | cuKernelGetName         |
+|      0.0 |          130453 |        12 |    10871.1 |    10465.5 |     6584 |     17713 |      3604.6 | cudaEventSynchronize    |
+|      0.0 |          121494 |         1 |   121494.0 |   121494.0 |   121494 |    121494 |         0.0 | cuLibraryUnload         |
+|      0.0 |           68393 |        48 |     1424.9 |      446.0 |      242 |     14780 |      2704.9 | cudaEventCreate         |
+|      0.0 |           30293 |        48 |      631.1 |      237.5 |      180 |      3285 |       826.1 | cudaEventDestroy        |
+|      0.0 |           10715 |         1 |    10715.0 |    10715.0 |    10715 |     10715 |         0.0 | cuModuleGetLoadingMode  |
+|      0.0 |            8482 |         1 |     8482.0 |     8482.0 |     8482 |      8482 |         0.0 | cuCtxSynchronize        |
+|      0.0 |            5420 |         3 |     1806.7 |     2424.0 |      483 |      2513 |      1147.2 | cuLibraryGetKernel      |
+|      0.0 |             826 |         1 |      826.0 |      826.0 |      826 |       826 |         0.0 | cudaGetDeviceProperties |
+|      0.0 |             534 |         1 |      534.0 |      534.0 |      534 |       534 |         0.0 | cuDeviceGetLuid         |
++----------+-----------------+-----------+------------+------------+----------+-----------+-------------+-------------------------+
+

@@ -1,0 +1,25 @@
+# build output
+build/
+out/
+cmake-build-*/
+*.obj
+*.o
+*.exe
+*.pdb
+*.ilk
+# run output (maps can be hundreds of MB)
+runs/
+*.bin
+*.bmp
+# profiler files (large; summaries are kept in results/raw)
+*.nsys-rep
+*.ncu-rep
+*.sqlite
+# editors / OS
+.vs/
+.vscode/
+*.swp
+Thumbs.db
+.DS_Store
+# report rendering
+docs/report/*.pdf

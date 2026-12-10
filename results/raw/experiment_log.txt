@@ -1,0 +1,2560 @@
+Experiment log 
+Generated 64 x 64 'noise' map (seed 1, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 2.89 ms
+  Targets planted: 0
+  Mean power (whole map, incl. targets): 0.9864
+  Min / max: 0.000124 / 9.513
+  Checksum: d99110026ea4a60c
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           0.654      0.654   0.014 / 0.016 / 0.624                  0          
+    tested cells 2916, detections 3, false alarms 3 (0 in clutter), measured Pfa 1.03e-03
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\scratch_q.csv
+Generated 256 x 256 'noise' map (seed 1, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 4.40 ms
+  Targets planted: 0
+  Mean power (whole map, incl. targets): 0.9968
+  Min / max: 0.000014 / 12.276
+  Checksum: 280e77154f85b692
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  seq            3.088      3.076                                          0      1.0x
+  omp            0.731      0.695                                          0      4.2x
+  cuda           0.164      0.162   0.073 / 0.050 / 0.043                  0     18.8x
+  tiled16        0.169      0.156   0.076 / 0.047 / 0.045                  0     18.3x
+  tiled32        0.164      0.156   0.074 / 0.046 / 0.041                  0     18.9x
+    tested cells 60516, detections 60, false alarms 60 (0 in clutter), measured Pfa 9.91e-04
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  seq           78.092     76.271                                          0      1.0x
+  omp           10.078      9.376                                          0      7.7x
+  cuda           0.683      0.664   0.096 / 0.534 / 0.051                  0    114.3x
+    tested cells 60516, detections 70, false alarms 70 (0 in clutter), measured Pfa 1.16e-03
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\e1_scaling.csv; quality -> C:\Builds\cfar-runs\exp\scratch_q.csv
+Generated 512 x 512 'noise' map (seed 1, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 1.65 ms
+  Targets planted: 0
+  Mean power (whole map, incl. targets): 1.0001
+  Min / max: 0.000001 / 12.276
+  Checksum: a94f8dba52a7cc87
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  seq           13.476     12.719                                          0      1.0x
+  omp            1.842      1.680                                          0      7.3x
+  cuda           0.323      0.310   0.130 / 0.088 / 0.108                  0     41.8x
+  tiled16        0.290      0.283   0.118 / 0.071 / 0.101                  0     46.4x
+  tiled32        0.287      0.281   0.118 / 0.070 / 0.097                  0     47.0x
+    tested cells 252004, detections 242, false alarms 242 (0 in clutter), measured Pfa 9.60e-04
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  seq          324.642    316.954                                          0      1.0x
+  omp           41.002     40.459                                          0      7.9x
+  cuda           1.937      1.932   0.145 / 1.652 / 0.134                  0    167.6x
+    tested cells 252004, detections 248, false alarms 248 (0 in clutter), measured Pfa 9.84e-04
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\e1_scaling.csv; quality -> C:\Builds\cfar-runs\exp\scratch_q.csv
+Generated 1024 x 1024 'noise' map (seed 1, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 2.75 ms
+  Targets planted: 0
+  Mean power (whole map, incl. targets): 1.0008
+  Min / max: 0.000001 / 15.069
+  Checksum: a7bd87d6c633bb1b
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  seq           54.857     52.667                                          0      1.0x
+  omp            7.750      7.579                                          0      7.1x
+  cuda           0.690      0.681   0.252 / 0.230 / 0.211                  0     79.5x
+  tiled16        0.660      0.639   0.252 / 0.178 / 0.226                  0     83.1x
+  tiled32        0.661      0.624   0.256 / 0.177 / 0.218                  0     83.0x
+    tested cells 1028196, detections 1006, false alarms 1006 (0 in clutter), measured Pfa 9.78e-04
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  seq         1089.001   1082.957                                          0      1.0x
+  omp          133.793    123.410                                          0      8.1x
+  cuda           9.320      7.223   0.311 / 8.817 / 0.266                  0    116.8x
+    tested cells 1028196, detections 1014, false alarms 1014 (0 in clutter), measured Pfa 9.86e-04
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\e1_scaling.csv; quality -> C:\Builds\cfar-runs\exp\scratch_q.csv
+Generated 2048 x 2048 'noise' map (seed 1, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 9.82 ms
+  Targets planted: 0
+  Mean power (whole map, incl. targets): 1.0001
+  Min / max: 0.000000 / 15.069
+  Checksum: 0074f4df7f1e03f0
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  seq          192.486    189.528                                          0      1.0x
+  omp           49.153     31.213                                          0      3.9x
+  cuda           2.251      2.231   0.850 / 0.892 / 0.509                  0     85.5x
+  tiled16        2.260      2.029   0.967 / 0.739 / 0.537                  0     85.2x
+  tiled32        2.115      2.031   0.855 / 0.727 / 0.526                  0     91.0x
+    tested cells 4153444, detections 4173, false alarms 4173 (0 in clutter), measured Pfa 1.00e-03
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  seq         4404.075   4388.571                                          0      1.0x
+  omp          500.100    489.256                                          0      8.8x
+  cuda          40.802     38.597   1.345 / 38.748 / 0.824                 0    107.9x
+    tested cells 4153444, detections 4203, false alarms 4203 (0 in clutter), measured Pfa 1.01e-03
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\e1_scaling.csv; quality -> C:\Builds\cfar-runs\exp\scratch_q.csv
+Generated 4096 x 4096 'noise' map (seed 1, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 40.62 ms
+  Targets planted: 0
+  Mean power (whole map, incl. targets): 1.0003
+  Min / max: 0.000000 / 16.514
+  Checksum: 160df104aeda2b37
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  omp          137.987    114.383                                          0          
+  cuda          10.569      9.897   5.022 / 3.427 / 1.776                  0          
+  tiled16        9.847      9.074   5.027 / 2.437 / 1.971                  0          
+  tiled32       10.033      9.114   5.166 / 2.459 / 1.960                  0          
+    tested cells 16695396, detections 16679, false alarms 16679 (0 in clutter), measured Pfa 9.99e-04
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  omp         1942.898   1841.392                                          0          
+  cuda         162.175    147.259   4.973 / 154.307 / 2.385                0          
+    tested cells 16695396, detections 16714, false alarms 16714 (0 in clutter), measured Pfa 1.00e-03
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\e1_scaling.csv; quality -> C:\Builds\cfar-runs\exp\scratch_q.csv
+Generated 4096 x 4096 'noise' map (seed 1, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 31.62 ms
+  Targets planted: 0
+  Mean power (whole map, incl. targets): 1.0003
+  Min / max: 0.000000 / 16.514
+  Checksum: 160df104aeda2b37
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  seq          784.392    784.392                                          0      1.0x
+    tested cells 16695396, detections 16679, false alarms 16679 (0 in clutter), measured Pfa 9.99e-04
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  seq        17830.642  17830.642                                          0      1.0x
+    tested cells 16695396, detections 16714, false alarms 16714 (0 in clutter), measured Pfa 1.00e-03
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\e1_scaling.csv; quality -> C:\Builds\cfar-runs\exp\scratch_q.csv
+Generated 8192 x 8192 'noise' map (seed 1, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 143.40 ms
+  Targets planted: 0
+  Mean power (whole map, incl. targets): 1.0000
+  Min / max: 0.000000 / 19.872
+  Checksum: 87c8b4cebeb34256
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  omp          522.511    498.591                                        n/a          
+  cuda          40.233     39.468   19.911 / 13.795 / 6.882              n/a          
+  tiled16       36.194     34.924   19.529 / 9.714 / 6.838               n/a          
+  tiled32       36.075     35.468   19.575 / 9.310 / 6.746               n/a          
+    tested cells 66945124, detections 67093, false alarms 67093 (0 in clutter), measured Pfa 1.00e-03
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  omp         8806.299   7964.250                                        n/a          
+  cuda         591.867    581.459   22.418 / 559.552 / 8.667             n/a          
+    tested cells 66945124, detections 67443, false alarms 67443 (0 in clutter), measured Pfa 1.01e-03
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\e1_scaling.csv; quality -> C:\Builds\cfar-runs\exp\scratch_q.csv
+Generated 2048 x 2048 'noise' map (seed 1, map 0, mu 1.000)
+  OpenMP threads: 1
+  Generation time: 36.99 ms
+  Targets planted: 0
+  Mean power (whole map, incl. targets): 1.0001
+  Min / max: 0.000000 / 15.069
+  Checksum: 0074f4df7f1e03f0
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  omp          221.953    212.577                                        n/a          
+    tested cells 4153444, detections 4173, false alarms 4173 (0 in clutter), measured Pfa 1.00e-03
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  omp         4523.239   4505.068                                        n/a          
+    tested cells 4153444, detections 4203, false alarms 4203 (0 in clutter), measured Pfa 1.01e-03
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\e2_threads.csv; quality -> C:\Builds\cfar-runs\exp\scratch_q.csv
+Generated 2048 x 2048 'noise' map (seed 1, map 0, mu 1.000)
+  OpenMP threads: 2
+  Generation time: 20.09 ms
+  Targets planted: 0
+  Mean power (whole map, incl. targets): 1.0001
+  Min / max: 0.000000 / 15.069
+  Checksum: 0074f4df7f1e03f0
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  omp           98.952     96.574                                        n/a          
+    tested cells 4153444, detections 4173, false alarms 4173 (0 in clutter), measured Pfa 1.00e-03
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  omp         2542.707   2257.497                                        n/a          
+    tested cells 4153444, detections 4203, false alarms 4203 (0 in clutter), measured Pfa 1.01e-03
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\e2_threads.csv; quality -> C:\Builds\cfar-runs\exp\scratch_q.csv
+Generated 2048 x 2048 'noise' map (seed 1, map 0, mu 1.000)
+  OpenMP threads: 4
+  Generation time: 12.42 ms
+  Targets planted: 0
+  Mean power (whole map, incl. targets): 1.0001
+  Min / max: 0.000000 / 15.069
+  Checksum: 0074f4df7f1e03f0
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  omp           50.327     50.033                                        n/a          
+    tested cells 4153444, detections 4173, false alarms 4173 (0 in clutter), measured Pfa 1.00e-03
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  omp         1194.881   1186.947                                        n/a          
+    tested cells 4153444, detections 4203, false alarms 4203 (0 in clutter), measured Pfa 1.01e-03
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\e2_threads.csv; quality -> C:\Builds\cfar-runs\exp\scratch_q.csv
+Generated 2048 x 2048 'noise' map (seed 1, map 0, mu 1.000)
+  OpenMP threads: 8
+  Generation time: 12.17 ms
+  Targets planted: 0
+  Mean power (whole map, incl. targets): 1.0001
+  Min / max: 0.000000 / 15.069
+  Checksum: 0074f4df7f1e03f0
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  omp           52.106     43.741                                        n/a          
+    tested cells 4153444, detections 4173, false alarms 4173 (0 in clutter), measured Pfa 1.00e-03
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  omp          718.349    710.953                                        n/a          
+    tested cells 4153444, detections 4203, false alarms 4203 (0 in clutter), measured Pfa 1.01e-03
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\e2_threads.csv; quality -> C:\Builds\cfar-runs\exp\scratch_q.csv
+Generated 2048 x 2048 'noise' map (seed 1, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 10.89 ms
+  Targets planted: 0
+  Mean power (whole map, incl. targets): 1.0001
+  Min / max: 0.000000 / 15.069
+  Checksum: 0074f4df7f1e03f0
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  omp           55.287     31.639                                        n/a          
+    tested cells 4153444, detections 4173, false alarms 4173 (0 in clutter), measured Pfa 1.00e-03
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  omp          559.722    547.093                                        n/a          
+    tested cells 4153444, detections 4203, false alarms 4203 (0 in clutter), measured Pfa 1.01e-03
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\e2_threads.csv; quality -> C:\Builds\cfar-runs\exp\scratch_q.csv
+Generated 2048 x 2048 'noise' map (seed 1, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 10.63 ms
+  Targets planted: 0
+  Mean power (whole map, incl. targets): 1.0001
+  Min / max: 0.000000 / 15.069
+  Checksum: 0074f4df7f1e03f0
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-02
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 4.70116)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           2.799      2.799   1.319 / 0.934 / 0.545                n/a          
+    tested cells 4153444, detections 41830, false alarms 41830 (0 in clutter), measured Pfa 1.01e-02
+OS-CFAR  (alpha = 3.46303, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda          40.403     40.403   1.393 / 38.257 / 0.754               n/a          
+    tested cells 4153444, detections 42034, false alarms 42034 (0 in clutter), measured Pfa 1.01e-02
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e3_pfa.csv
+Generated 2048 x 2048 'noise' map (seed 2, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 10.75 ms
+  Targets planted: 0
+  Mean power (whole map, incl. targets): 0.9996
+  Min / max: 0.000001 / 14.837
+  Checksum: e89c68b6e8a7a155
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-02
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 4.70116)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           2.782      2.782   1.382 / 0.835 / 0.565                n/a          
+    tested cells 4153444, detections 41397, false alarms 41397 (0 in clutter), measured Pfa 9.97e-03
+OS-CFAR  (alpha = 3.46303, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda          44.354     44.354   1.274 / 41.878 / 1.201               n/a          
+    tested cells 4153444, detections 41484, false alarms 41484 (0 in clutter), measured Pfa 9.99e-03
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e3_pfa.csv
+Generated 2048 x 2048 'noise' map (seed 3, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 11.66 ms
+  Targets planted: 0
+  Mean power (whole map, incl. targets): 0.9994
+  Min / max: 0.000000 / 16.025
+  Checksum: 7a5c2984fb2547ad
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-02
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 4.70116)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           2.693      2.693   1.333 / 0.829 / 0.531                n/a          
+    tested cells 4153444, detections 41567, false alarms 41567 (0 in clutter), measured Pfa 1.00e-02
+OS-CFAR  (alpha = 3.46303, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda          42.335     42.335   1.400 / 39.901 / 1.034               n/a          
+    tested cells 4153444, detections 41626, false alarms 41626 (0 in clutter), measured Pfa 1.00e-02
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e3_pfa.csv
+Generated 2048 x 2048 'noise' map (seed 4, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 13.13 ms
+  Targets planted: 0
+  Mean power (whole map, incl. targets): 0.9997
+  Min / max: 0.000000 / 15.970
+  Checksum: cecef969aa7e7cd5
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-02
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 4.70116)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           2.753      2.753   1.326 / 0.860 / 0.566                n/a          
+    tested cells 4153444, detections 41357, false alarms 41357 (0 in clutter), measured Pfa 9.96e-03
+OS-CFAR  (alpha = 3.46303, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda          43.263     43.263   1.319 / 41.190 / 0.753               n/a          
+    tested cells 4153444, detections 41151, false alarms 41151 (0 in clutter), measured Pfa 9.91e-03
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e3_pfa.csv
+Generated 2048 x 2048 'noise' map (seed 5, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 11.12 ms
+  Targets planted: 0
+  Mean power (whole map, incl. targets): 1.0005
+  Min / max: 0.000000 / 16.996
+  Checksum: ea270ab7e7b54ca3
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-02
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 4.70116)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           2.709      2.709   1.326 / 0.831 / 0.552                n/a          
+    tested cells 4153444, detections 41390, false alarms 41390 (0 in clutter), measured Pfa 9.97e-03
+OS-CFAR  (alpha = 3.46303, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda          43.424     43.424   1.216 / 41.082 / 1.126               n/a          
+    tested cells 4153444, detections 41311, false alarms 41311 (0 in clutter), measured Pfa 9.95e-03
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e3_pfa.csv
+Generated 2048 x 2048 'noise' map (seed 1, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 11.18 ms
+  Targets planted: 0
+  Mean power (whole map, incl. targets): 1.0001
+  Min / max: 0.000000 / 15.069
+  Checksum: 0074f4df7f1e03f0
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           2.751      2.751   1.370 / 0.835 / 0.545                n/a          
+    tested cells 4153444, detections 4173, false alarms 4173 (0 in clutter), measured Pfa 1.00e-03
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda          41.869     41.869   1.221 / 39.933 / 0.715               n/a          
+    tested cells 4153444, detections 4203, false alarms 4203 (0 in clutter), measured Pfa 1.01e-03
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e3_pfa.csv
+Generated 2048 x 2048 'noise' map (seed 2, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 11.81 ms
+  Targets planted: 0
+  Mean power (whole map, incl. targets): 0.9996
+  Min / max: 0.000001 / 14.837
+  Checksum: e89c68b6e8a7a155
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           2.682      2.682   1.318 / 0.826 / 0.538                n/a          
+    tested cells 4153444, detections 4071, false alarms 4071 (0 in clutter), measured Pfa 9.80e-04
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda          42.856     42.856   1.274 / 40.695 / 0.887               n/a          
+    tested cells 4153444, detections 4097, false alarms 4097 (0 in clutter), measured Pfa 9.86e-04
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e3_pfa.csv
+Generated 2048 x 2048 'noise' map (seed 3, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 12.66 ms
+  Targets planted: 0
+  Mean power (whole map, incl. targets): 0.9994
+  Min / max: 0.000000 / 16.025
+  Checksum: 7a5c2984fb2547ad
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           2.721      2.721   1.339 / 0.830 / 0.553                n/a          
+    tested cells 4153444, detections 4236, false alarms 4236 (0 in clutter), measured Pfa 1.02e-03
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda          41.169     41.169   1.733 / 38.557 / 0.879               n/a          
+    tested cells 4153444, detections 4238, false alarms 4238 (0 in clutter), measured Pfa 1.02e-03
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e3_pfa.csv
+Generated 2048 x 2048 'noise' map (seed 4, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 11.19 ms
+  Targets planted: 0
+  Mean power (whole map, incl. targets): 0.9997
+  Min / max: 0.000000 / 15.970
+  Checksum: cecef969aa7e7cd5
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           2.718      2.718   1.336 / 0.824 / 0.558                n/a          
+    tested cells 4153444, detections 4101, false alarms 4101 (0 in clutter), measured Pfa 9.87e-04
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda          44.062     44.062   1.308 / 41.909 / 0.845               n/a          
+    tested cells 4153444, detections 4028, false alarms 4028 (0 in clutter), measured Pfa 9.70e-04
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e3_pfa.csv
+Generated 2048 x 2048 'noise' map (seed 5, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 10.93 ms
+  Targets planted: 0
+  Mean power (whole map, incl. targets): 1.0005
+  Min / max: 0.000000 / 16.996
+  Checksum: ea270ab7e7b54ca3
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           2.764      2.764   1.361 / 0.842 / 0.561                n/a          
+    tested cells 4153444, detections 4058, false alarms 4058 (0 in clutter), measured Pfa 9.77e-04
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda          43.832     43.832   1.226 / 41.585 / 1.022               n/a          
+    tested cells 4153444, detections 4102, false alarms 4102 (0 in clutter), measured Pfa 9.88e-04
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e3_pfa.csv
+Generated 2048 x 2048 'noise' map (seed 1, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 11.06 ms
+  Targets planted: 0
+  Mean power (whole map, incl. targets): 1.0001
+  Min / max: 0.000000 / 15.069
+  Checksum: 0074f4df7f1e03f0
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-04
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 9.59965)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           2.896      2.896   1.325 / 0.843 / 0.728                n/a          
+    tested cells 4153444, detections 422, false alarms 422 (0 in clutter), measured Pfa 1.02e-04
+OS-CFAR  (alpha = 7.15070, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda          46.225     46.225   1.637 / 43.649 / 0.939               n/a          
+    tested cells 4153444, detections 429, false alarms 429 (0 in clutter), measured Pfa 1.03e-04
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e3_pfa.csv
+Generated 2048 x 2048 'noise' map (seed 2, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 11.73 ms
+  Targets planted: 0
+  Mean power (whole map, incl. targets): 0.9996
+  Min / max: 0.000001 / 14.837
+  Checksum: e89c68b6e8a7a155
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-04
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 9.59965)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           2.681      2.681   1.317 / 0.825 / 0.539                n/a          
+    tested cells 4153444, detections 409, false alarms 409 (0 in clutter), measured Pfa 9.85e-05
+OS-CFAR  (alpha = 7.15070, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda          44.040     44.040   1.609 / 41.409 / 1.021               n/a          
+    tested cells 4153444, detections 403, false alarms 403 (0 in clutter), measured Pfa 9.70e-05
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e3_pfa.csv
+Generated 2048 x 2048 'noise' map (seed 3, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 12.01 ms
+  Targets planted: 0
+  Mean power (whole map, incl. targets): 0.9994
+  Min / max: 0.000000 / 16.025
+  Checksum: 7a5c2984fb2547ad
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-04
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 9.59965)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           2.840      2.840   1.444 / 0.860 / 0.537                n/a          
+    tested cells 4153444, detections 463, false alarms 463 (0 in clutter), measured Pfa 1.11e-04
+OS-CFAR  (alpha = 7.15070, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda          41.915     41.915   1.225 / 39.874 / 0.816               n/a          
+    tested cells 4153444, detections 438, false alarms 438 (0 in clutter), measured Pfa 1.05e-04
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e3_pfa.csv
+Generated 2048 x 2048 'noise' map (seed 4, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 9.47 ms
+  Targets planted: 0
+  Mean power (whole map, incl. targets): 0.9997
+  Min / max: 0.000000 / 15.970
+  Checksum: cecef969aa7e7cd5
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-04
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 9.59965)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           2.772      2.772   1.370 / 0.852 / 0.550                n/a          
+    tested cells 4153444, detections 413, false alarms 413 (0 in clutter), measured Pfa 9.94e-05
+OS-CFAR  (alpha = 7.15070, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda          43.595     43.595   1.210 / 41.324 / 1.061               n/a          
+    tested cells 4153444, detections 407, false alarms 407 (0 in clutter), measured Pfa 9.80e-05
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e3_pfa.csv
+Generated 2048 x 2048 'noise' map (seed 5, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 13.51 ms
+  Targets planted: 0
+  Mean power (whole map, incl. targets): 1.0005
+  Min / max: 0.000000 / 16.996
+  Checksum: ea270ab7e7b54ca3
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-04
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 9.59965)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           2.905      2.905   1.490 / 0.832 / 0.583                n/a          
+    tested cells 4153444, detections 402, false alarms 402 (0 in clutter), measured Pfa 9.68e-05
+OS-CFAR  (alpha = 7.15070, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda          43.163     43.163   1.305 / 40.975 / 0.883               n/a          
+    tested cells 4153444, detections 402, false alarms 402 (0 in clutter), measured Pfa 9.68e-05
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e3_pfa.csv
+Generated 1024 x 1024 'isolated' map (seed 1, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 6.55 ms
+  Targets planted: 3969
+  Mean power (whole map, incl. targets): 1.0286
+  Min / max: 0.000001 / 23.506
+  Checksum: b04c0486245e8f17
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           0.876      0.876   0.365 / 0.267 / 0.244                n/a          
+    tested cells 1028196, detections 2942, false alarms 866 (0 in clutter), measured Pfa 8.46e-04
+    isolated        2076 / 3969 detected ( 52.3%)
+    by SNR:  4 dB 2%  4.5 dB 2%  5 dB 5%  5.5 dB 3%  6 dB 3%  6.5 dB 7%  7 dB 15%  7.5 dB 29%  8 dB 50%  8.5 dB 78%  9 dB 97%  9.5 dB 100%  10 dB 100%  10.5 dB 100%  11 dB 100%  11.5 dB 100%  12 dB 100%
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           7.096      7.096   0.271 / 6.564 / 0.262                n/a          
+    tested cells 1028196, detections 2989, false alarms 943 (0 in clutter), measured Pfa 9.21e-04
+    isolated        2046 / 3969 detected ( 51.5%)
+    by SNR:  4 dB 3%  4.5 dB 1%  5 dB 4%  5.5 dB 3%  6 dB 6%  6.5 dB 6%  7 dB 13%  7.5 dB 29%  8 dB 57%  8.5 dB 69%  9 dB 89%  9.5 dB 98%  10 dB 100%  10.5 dB 100%  11 dB 100%  11.5 dB 100%  12 dB 100%
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e4_snr.csv
+Generated 1024 x 1024 'isolated' map (seed 2, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 3.92 ms
+  Targets planted: 3969
+  Mean power (whole map, incl. targets): 1.0265
+  Min / max: 0.000001 / 21.429
+  Checksum: 8fe48b1e555db19a
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           0.810      0.810   0.362 / 0.237 / 0.211                n/a          
+    tested cells 1028196, detections 2936, false alarms 851 (0 in clutter), measured Pfa 8.31e-04
+    isolated        2085 / 3969 detected ( 52.5%)
+    by SNR:  4 dB 3%  4.5 dB 2%  5 dB 3%  5.5 dB 3%  6 dB 5%  6.5 dB 10%  7 dB 10%  7.5 dB 30%  8 dB 50%  8.5 dB 81%  9 dB 97%  9.5 dB 100%  10 dB 100%  10.5 dB 100%  11 dB 100%  11.5 dB 100%  12 dB 100%
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           7.328      7.328   0.275 / 6.743 / 0.310                n/a          
+    tested cells 1028196, detections 2966, false alarms 929 (0 in clutter), measured Pfa 9.07e-04
+    isolated        2037 / 3969 detected ( 51.3%)
+    by SNR:  4 dB 2%  4.5 dB 2%  5 dB 2%  5.5 dB 3%  6 dB 4%  6.5 dB 7%  7 dB 10%  7.5 dB 32%  8 dB 48%  8.5 dB 73%  9 dB 92%  9.5 dB 100%  10 dB 100%  10.5 dB 100%  11 dB 100%  11.5 dB 100%  12 dB 100%
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e4_snr.csv
+Generated 1024 x 1024 'isolated' map (seed 3, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 4.36 ms
+  Targets planted: 3969
+  Mean power (whole map, incl. targets): 1.0280
+  Min / max: 0.000001 / 20.236
+  Checksum: ff6439f9e6e41002
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           0.935      0.935   0.377 / 0.314 / 0.244                n/a          
+    tested cells 1028196, detections 2942, false alarms 874 (0 in clutter), measured Pfa 8.53e-04
+    isolated        2068 / 3969 detected ( 52.1%)
+    by SNR:  4 dB 0%  4.5 dB 2%  5 dB 2%  5.5 dB 4%  6 dB 4%  6.5 dB 5%  7 dB 9%  7.5 dB 29%  8 dB 54%  8.5 dB 85%  9 dB 95%  9.5 dB 100%  10 dB 100%  10.5 dB 100%  11 dB 100%  11.5 dB 100%  12 dB 100%
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           7.084      7.084   0.279 / 6.426 / 0.378                n/a          
+    tested cells 1028196, detections 3062, false alarms 1022 (0 in clutter), measured Pfa 9.98e-04
+    isolated        2040 / 3969 detected ( 51.4%)
+    by SNR:  4 dB 0%  4.5 dB 2%  5 dB 2%  5.5 dB 5%  6 dB 5%  6.5 dB 7%  7 dB 12%  7.5 dB 29%  8 dB 47%  8.5 dB 78%  9 dB 91%  9.5 dB 98%  10 dB 100%  10.5 dB 100%  11 dB 100%  11.5 dB 100%  12 dB 100%
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e4_snr.csv
+Generated 1024 x 1024 'isolated' map (seed 4, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 5.31 ms
+  Targets planted: 3969
+  Mean power (whole map, incl. targets): 1.0275
+  Min / max: 0.000001 / 25.528
+  Checksum: c2e14e2c2e114a00
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           0.891      0.891   0.422 / 0.243 / 0.225                n/a          
+    tested cells 1028196, detections 2978, false alarms 863 (0 in clutter), measured Pfa 8.43e-04
+    isolated        2115 / 3969 detected ( 53.3%)
+    by SNR:  4 dB 3%  4.5 dB 1%  5 dB 3%  5.5 dB 5%  6 dB 10%  6.5 dB 9%  7 dB 14%  7.5 dB 27%  8 dB 62%  8.5 dB 76%  9 dB 97%  9.5 dB 100%  10 dB 100%  10.5 dB 100%  11 dB 100%  11.5 dB 100%  12 dB 100%
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda          10.714     10.714   0.313 / 10.117 / 0.284               n/a          
+    tested cells 1028196, detections 2987, false alarms 938 (0 in clutter), measured Pfa 9.16e-04
+    isolated        2049 / 3969 detected ( 51.6%)
+    by SNR:  4 dB 2%  4.5 dB 2%  5 dB 3%  5.5 dB 4%  6 dB 10%  6.5 dB 7%  7 dB 14%  7.5 dB 24%  8 dB 52%  8.5 dB 71%  9 dB 92%  9.5 dB 98%  10 dB 100%  10.5 dB 100%  11 dB 100%  11.5 dB 100%  12 dB 100%
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e4_snr.csv
+Generated 1024 x 1024 'isolated' map (seed 5, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 4.49 ms
+  Targets planted: 3969
+  Mean power (whole map, incl. targets): 1.0284
+  Min / max: 0.000001 / 21.975
+  Checksum: 914548d631ea4bb0
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           0.899      0.899   0.428 / 0.238 / 0.234                n/a          
+    tested cells 1028196, detections 2929, false alarms 872 (0 in clutter), measured Pfa 8.51e-04
+    isolated        2057 / 3969 detected ( 51.8%)
+    by SNR:  4 dB 0%  4.5 dB 1%  5 dB 1%  5.5 dB 3%  6 dB 4%  6.5 dB 10%  7 dB 18%  7.5 dB 24%  8 dB 45%  8.5 dB 77%  9 dB 99%  9.5 dB 100%  10 dB 100%  10.5 dB 100%  11 dB 100%  11.5 dB 100%  12 dB 100%
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda          10.532     10.532   0.276 / 9.988 / 0.268                n/a          
+    tested cells 1028196, detections 3013, false alarms 982 (0 in clutter), measured Pfa 9.59e-04
+    isolated        2031 / 3969 detected ( 51.2%)
+    by SNR:  4 dB 0%  4.5 dB 1%  5 dB 1%  5.5 dB 4%  6 dB 4%  6.5 dB 12%  7 dB 17%  7.5 dB 23%  8 dB 44%  8.5 dB 73%  9 dB 94%  9.5 dB 99%  10 dB 100%  10.5 dB 100%  11 dB 100%  11.5 dB 100%  12 dB 100%
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e4_snr.csv
+Generated 1024 x 1024 'isolated' map (seed 6, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 5.23 ms
+  Targets planted: 3969
+  Mean power (whole map, incl. targets): 1.0276
+  Min / max: 0.000001 / 22.967
+  Checksum: ea229d37099ed4f8
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           0.956      0.956   0.470 / 0.239 / 0.246                n/a          
+    tested cells 1028196, detections 2963, false alarms 882 (0 in clutter), measured Pfa 8.61e-04
+    isolated        2081 / 3969 detected ( 52.4%)
+    by SNR:  4 dB 0%  4.5 dB 4%  5 dB 3%  5.5 dB 2%  6 dB 6%  6.5 dB 6%  7 dB 16%  7.5 dB 27%  8 dB 53%  8.5 dB 80%  9 dB 96%  9.5 dB 100%  10 dB 100%  10.5 dB 100%  11 dB 100%  11.5 dB 100%  12 dB 100%
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           6.965      6.965   0.287 / 6.265 / 0.413                n/a          
+    tested cells 1028196, detections 3067, false alarms 1031 (0 in clutter), measured Pfa 1.01e-03
+    isolated        2036 / 3969 detected ( 51.3%)
+    by SNR:  4 dB 0%  4.5 dB 3%  5 dB 4%  5.5 dB 2%  6 dB 4%  6.5 dB 6%  7 dB 17%  7.5 dB 24%  8 dB 45%  8.5 dB 75%  9 dB 94%  9.5 dB 99%  10 dB 100%  10.5 dB 100%  11 dB 100%  11.5 dB 100%  12 dB 100%
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e4_snr.csv
+Generated 1024 x 1024 'isolated' map (seed 7, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 4.98 ms
+  Targets planted: 3969
+  Mean power (whole map, incl. targets): 1.0276
+  Min / max: 0.000005 / 20.725
+  Checksum: a5e868bb4bed90b6
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           1.070      1.070   0.494 / 0.287 / 0.289                n/a          
+    tested cells 1028196, detections 3000, false alarms 901 (0 in clutter), measured Pfa 8.80e-04
+    isolated        2099 / 3969 detected ( 52.9%)
+    by SNR:  4 dB 1%  4.5 dB 2%  5 dB 1%  5.5 dB 2%  6 dB 5%  6.5 dB 8%  7 dB 13%  7.5 dB 32%  8 dB 53%  8.5 dB 84%  9 dB 99%  9.5 dB 100%  10 dB 100%  10.5 dB 100%  11 dB 100%  11.5 dB 100%  12 dB 100%
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           6.792      6.792   0.278 / 6.246 / 0.268                n/a          
+    tested cells 1028196, detections 3066, false alarms 1006 (0 in clutter), measured Pfa 9.82e-04
+    isolated        2060 / 3969 detected ( 51.9%)
+    by SNR:  4 dB 1%  4.5 dB 2%  5 dB 2%  5.5 dB 3%  6 dB 4%  6.5 dB 6%  7 dB 15%  7.5 dB 34%  8 dB 48%  8.5 dB 77%  9 dB 92%  9.5 dB 99%  10 dB 100%  10.5 dB 100%  11 dB 100%  11.5 dB 100%  12 dB 100%
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e4_snr.csv
+Generated 1024 x 1024 'isolated' map (seed 8, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 5.11 ms
+  Targets planted: 3969
+  Mean power (whole map, incl. targets): 1.0268
+  Min / max: 0.000001 / 21.649
+  Checksum: f80402ecbb4466ae
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           0.813      0.813   0.367 / 0.233 / 0.214                n/a          
+    tested cells 1028196, detections 2872, false alarms 795 (0 in clutter), measured Pfa 7.76e-04
+    isolated        2077 / 3969 detected ( 52.3%)
+    by SNR:  4 dB 0%  4.5 dB 3%  5 dB 1%  5.5 dB 3%  6 dB 6%  6.5 dB 10%  7 dB 15%  7.5 dB 28%  8 dB 49%  8.5 dB 79%  9 dB 98%  9.5 dB 100%  10 dB 100%  10.5 dB 100%  11 dB 100%  11.5 dB 100%  12 dB 100%
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           7.207      7.207   0.399 / 6.472 / 0.336                n/a          
+    tested cells 1028196, detections 2976, false alarms 925 (0 in clutter), measured Pfa 9.03e-04
+    isolated        2051 / 3969 detected ( 51.7%)
+    by SNR:  4 dB 2%  4.5 dB 3%  5 dB 3%  5.5 dB 4%  6 dB 5%  6.5 dB 8%  7 dB 18%  7.5 dB 29%  8 dB 45%  8.5 dB 73%  9 dB 92%  9.5 dB 98%  10 dB 100%  10.5 dB 100%  11 dB 100%  11.5 dB 100%  12 dB 100%
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e4_snr.csv
+Generated 1024 x 1024 'isolated' map (seed 9, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 6.46 ms
+  Targets planted: 3969
+  Mean power (whole map, incl. targets): 1.0280
+  Min / max: 0.000002 / 22.029
+  Checksum: fedcc9fa2d93e201
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           0.873      0.873   0.386 / 0.253 / 0.234                n/a          
+    tested cells 1028196, detections 2896, false alarms 830 (0 in clutter), measured Pfa 8.10e-04
+    isolated        2066 / 3969 detected ( 52.1%)
+    by SNR:  4 dB 0%  4.5 dB 2%  5 dB 1%  5.5 dB 4%  6 dB 5%  6.5 dB 12%  7 dB 12%  7.5 dB 29%  8 dB 49%  8.5 dB 78%  9 dB 95%  9.5 dB 99%  10 dB 100%  10.5 dB 100%  11 dB 100%  11.5 dB 100%  12 dB 100%
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           7.029      7.029   0.270 / 6.462 / 0.298                n/a          
+    tested cells 1028196, detections 3027, false alarms 991 (0 in clutter), measured Pfa 9.68e-04
+    isolated        2036 / 3969 detected ( 51.3%)
+    by SNR:  4 dB 0%  4.5 dB 2%  5 dB 3%  5.5 dB 3%  6 dB 5%  6.5 dB 10%  7 dB 13%  7.5 dB 25%  8 dB 47%  8.5 dB 74%  9 dB 92%  9.5 dB 99%  10 dB 100%  10.5 dB 100%  11 dB 100%  11.5 dB 100%  12 dB 100%
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e4_snr.csv
+Generated 1024 x 1024 'isolated' map (seed 10, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 7.36 ms
+  Targets planted: 3969
+  Mean power (whole map, incl. targets): 1.0262
+  Min / max: 0.000001 / 22.867
+  Checksum: 1b9983dec01532eb
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           0.830      0.830   0.372 / 0.234 / 0.224                n/a          
+    tested cells 1028196, detections 3030, false alarms 924 (0 in clutter), measured Pfa 9.02e-04
+    isolated        2106 / 3969 detected ( 53.1%)
+    by SNR:  4 dB 3%  4.5 dB 3%  5 dB 1%  5.5 dB 7%  6 dB 6%  6.5 dB 11%  7 dB 15%  7.5 dB 27%  8 dB 51%  8.5 dB 83%  9 dB 97%  9.5 dB 100%  10 dB 100%  10.5 dB 100%  11 dB 100%  11.5 dB 100%  12 dB 100%
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           7.125      7.125   0.292 / 6.462 / 0.372                n/a          
+    tested cells 1028196, detections 3070, false alarms 1010 (0 in clutter), measured Pfa 9.86e-04
+    isolated        2060 / 3969 detected ( 51.9%)
+    by SNR:  4 dB 4%  4.5 dB 2%  5 dB 1%  5.5 dB 7%  6 dB 4%  6.5 dB 9%  7 dB 15%  7.5 dB 26%  8 dB 46%  8.5 dB 75%  9 dB 96%  9.5 dB 98%  10 dB 100%  10.5 dB 100%  11 dB 100%  11.5 dB 100%  12 dB 100%
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e4_snr.csv
+Generated 1024 x 1024 'masking' map (seed 1, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 4.29 ms
+  Targets planted: 2048
+  Mean power (whole map, incl. targets): 1.3291
+  Min / max: 0.000001 / 324.078
+  Checksum: e7fd836a9cb13588
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           0.917      0.917   0.380 / 0.262 / 0.275                n/a          
+    tested cells 1028196, detections 2925, false alarms 877 (0 in clutter), measured Pfa 8.55e-04
+    strong          1024 / 1024 detected (100.0%)
+    weak            1024 / 1024 detected (100.0%)
+    by SNR:  13 dB 100%  25 dB 100%
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           7.043      7.043   0.278 / 6.477 / 0.288                n/a          
+    tested cells 1028196, detections 3029, false alarms 981 (0 in clutter), measured Pfa 9.56e-04
+    strong          1024 / 1024 detected (100.0%)
+    weak            1024 / 1024 detected (100.0%)
+    by SNR:  13 dB 100%  25 dB 100%
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e5_masking.csv
+Generated 1024 x 1024 'masking' map (seed 2, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 5.42 ms
+  Targets planted: 2048
+  Mean power (whole map, incl. targets): 1.3270
+  Min / max: 0.000001 / 323.520
+  Checksum: 1f4c7ebc83794189
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           0.964      0.964   0.479 / 0.239 / 0.246                n/a          
+    tested cells 1028196, detections 2926, false alarms 878 (0 in clutter), measured Pfa 8.56e-04
+    strong          1024 / 1024 detected (100.0%)
+    weak            1024 / 1024 detected (100.0%)
+    by SNR:  13 dB 100%  25 dB 100%
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           7.211      7.211   0.401 / 6.490 / 0.319                n/a          
+    tested cells 1028196, detections 3003, false alarms 955 (0 in clutter), measured Pfa 9.31e-04
+    strong          1024 / 1024 detected (100.0%)
+    weak            1024 / 1024 detected (100.0%)
+    by SNR:  13 dB 100%  25 dB 100%
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e5_masking.csv
+Generated 1024 x 1024 'masking' map (seed 3, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 4.75 ms
+  Targets planted: 2048
+  Mean power (whole map, incl. targets): 1.3284
+  Min / max: 0.000001 / 322.843
+  Checksum: 31a879cf58d4d09e
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           1.024      1.024   0.473 / 0.308 / 0.242                n/a          
+    tested cells 1028196, detections 2963, false alarms 915 (0 in clutter), measured Pfa 8.92e-04
+    strong          1024 / 1024 detected (100.0%)
+    weak            1024 / 1024 detected (100.0%)
+    by SNR:  13 dB 100%  25 dB 100%
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           7.237      7.237   0.275 / 6.632 / 0.330                n/a          
+    tested cells 1028196, detections 3085, false alarms 1037 (0 in clutter), measured Pfa 1.01e-03
+    strong          1024 / 1024 detected (100.0%)
+    weak            1024 / 1024 detected (100.0%)
+    by SNR:  13 dB 100%  25 dB 100%
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e5_masking.csv
+Generated 1024 x 1024 'masking' map (seed 4, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 5.30 ms
+  Targets planted: 2048
+  Mean power (whole map, incl. targets): 1.3280
+  Min / max: 0.000001 / 323.087
+  Checksum: dba472f2139ea4a6
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           0.906      0.906   0.377 / 0.314 / 0.214                n/a          
+    tested cells 1028196, detections 2927, false alarms 879 (0 in clutter), measured Pfa 8.57e-04
+    strong          1024 / 1024 detected (100.0%)
+    weak            1024 / 1024 detected (100.0%)
+    by SNR:  13 dB 100%  25 dB 100%
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           7.306      7.306   0.316 / 6.669 / 0.320                n/a          
+    tested cells 1028196, detections 3023, false alarms 975 (0 in clutter), measured Pfa 9.50e-04
+    strong          1024 / 1024 detected (100.0%)
+    weak            1024 / 1024 detected (100.0%)
+    by SNR:  13 dB 100%  25 dB 100%
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e5_masking.csv
+Generated 1024 x 1024 'masking' map (seed 5, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 3.92 ms
+  Targets planted: 2048
+  Mean power (whole map, incl. targets): 1.3288
+  Min / max: 0.000001 / 323.556
+  Checksum: b46775a967210fec
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           0.976      0.976   0.373 / 0.344 / 0.260                n/a          
+    tested cells 1028196, detections 2948, false alarms 900 (0 in clutter), measured Pfa 8.77e-04
+    strong          1024 / 1024 detected (100.0%)
+    weak            1024 / 1024 detected (100.0%)
+    by SNR:  13 dB 100%  25 dB 100%
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           7.325      7.325   0.279 / 6.678 / 0.368                n/a          
+    tested cells 1028196, detections 3058, false alarms 1010 (0 in clutter), measured Pfa 9.84e-04
+    strong          1024 / 1024 detected (100.0%)
+    weak            1024 / 1024 detected (100.0%)
+    by SNR:  13 dB 100%  25 dB 100%
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e5_masking.csv
+Generated 1024 x 1024 'masking' map (seed 1, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 4.49 ms
+  Targets planted: 2048
+  Mean power (whole map, incl. targets): 1.3291
+  Min / max: 0.000001 / 322.605
+  Checksum: 29f8cde40897ceaf
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           0.935      0.935   0.386 / 0.323 / 0.226                n/a          
+    tested cells 1028196, detections 1894, false alarms 868 (0 in clutter), measured Pfa 8.46e-04
+    strong          1024 / 1024 detected (100.0%)
+    weak               2 / 1024 detected (  0.2%)
+    by SNR:  13 dB 0%  25 dB 100%
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           7.061      7.061   0.289 / 6.460 / 0.312                n/a          
+    tested cells 1028196, detections 3031, false alarms 983 (0 in clutter), measured Pfa 9.58e-04
+    strong          1024 / 1024 detected (100.0%)
+    weak            1024 / 1024 detected (100.0%)
+    by SNR:  13 dB 100%  25 dB 100%
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e5_masking.csv
+Generated 1024 x 1024 'masking' map (seed 2, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 4.02 ms
+  Targets planted: 2048
+  Mean power (whole map, incl. targets): 1.3270
+  Min / max: 0.000001 / 325.646
+  Checksum: 436d71be7b94644d
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           0.955      0.955   0.361 / 0.340 / 0.254                n/a          
+    tested cells 1028196, detections 1895, false alarms 868 (0 in clutter), measured Pfa 8.46e-04
+    strong          1024 / 1024 detected (100.0%)
+    weak               3 / 1024 detected (  0.3%)
+    by SNR:  13 dB 0%  25 dB 100%
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           7.286      7.286   0.398 / 6.602 / 0.285                n/a          
+    tested cells 1028196, detections 3003, false alarms 955 (0 in clutter), measured Pfa 9.31e-04
+    strong          1024 / 1024 detected (100.0%)
+    weak            1024 / 1024 detected (100.0%)
+    by SNR:  13 dB 100%  25 dB 100%
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e5_masking.csv
+Generated 1024 x 1024 'masking' map (seed 3, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 6.45 ms
+  Targets planted: 2048
+  Mean power (whole map, incl. targets): 1.3284
+  Min / max: 0.000001 / 323.594
+  Checksum: f56d76145a1c143f
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           1.032      1.032   0.487 / 0.303 / 0.242                n/a          
+    tested cells 1028196, detections 1929, false alarms 904 (0 in clutter), measured Pfa 8.81e-04
+    strong          1024 / 1024 detected (100.0%)
+    weak               1 / 1024 detected (  0.1%)
+    by SNR:  13 dB 0%  25 dB 100%
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           6.903      6.903   0.320 / 6.252 / 0.332                n/a          
+    tested cells 1028196, detections 3083, false alarms 1035 (0 in clutter), measured Pfa 1.01e-03
+    strong          1024 / 1024 detected (100.0%)
+    weak            1024 / 1024 detected (100.0%)
+    by SNR:  13 dB 100%  25 dB 100%
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e5_masking.csv
+Generated 1024 x 1024 'masking' map (seed 4, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 3.72 ms
+  Targets planted: 2048
+  Mean power (whole map, incl. targets): 1.3280
+  Min / max: 0.000001 / 325.103
+  Checksum: 94bec7312bf34aba
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           1.051      1.051   0.360 / 0.427 / 0.265                n/a          
+    tested cells 1028196, detections 1895, false alarms 870 (0 in clutter), measured Pfa 8.48e-04
+    strong          1024 / 1024 detected (100.0%)
+    weak               1 / 1024 detected (  0.1%)
+    by SNR:  13 dB 0%  25 dB 100%
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           7.135      7.135   0.277 / 6.591 / 0.266                n/a          
+    tested cells 1028196, detections 3016, false alarms 968 (0 in clutter), measured Pfa 9.43e-04
+    strong          1024 / 1024 detected (100.0%)
+    weak            1024 / 1024 detected (100.0%)
+    by SNR:  13 dB 100%  25 dB 100%
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e5_masking.csv
+Generated 1024 x 1024 'masking' map (seed 5, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 6.45 ms
+  Targets planted: 2048
+  Mean power (whole map, incl. targets): 1.3288
+  Min / max: 0.000001 / 325.747
+  Checksum: 5ed86027d7510c4a
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           1.042      1.042   0.481 / 0.324 / 0.237                n/a          
+    tested cells 1028196, detections 1919, false alarms 894 (0 in clutter), measured Pfa 8.71e-04
+    strong          1024 / 1024 detected (100.0%)
+    weak               1 / 1024 detected (  0.1%)
+    by SNR:  13 dB 0%  25 dB 100%
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           7.166      7.166   0.279 / 6.406 / 0.481                n/a          
+    tested cells 1028196, detections 3058, false alarms 1010 (0 in clutter), measured Pfa 9.84e-04
+    strong          1024 / 1024 detected (100.0%)
+    weak            1024 / 1024 detected (100.0%)
+    by SNR:  13 dB 100%  25 dB 100%
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e5_masking.csv
+Generated 1024 x 1024 'masking' map (seed 1, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 5.40 ms
+  Targets planted: 2048
+  Mean power (whole map, incl. targets): 1.3291
+  Min / max: 0.000001 / 323.411
+  Checksum: 3b934ed1ac1ab4e6
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           0.994      0.994   0.366 / 0.346 / 0.283                n/a          
+    tested cells 1028196, detections 1883, false alarms 857 (0 in clutter), measured Pfa 8.35e-04
+    strong          1024 / 1024 detected (100.0%)
+    weak               2 / 1024 detected (  0.2%)
+    by SNR:  13 dB 0%  25 dB 100%
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           7.117      7.117   0.299 / 6.548 / 0.270                n/a          
+    tested cells 1028196, detections 3027, false alarms 979 (0 in clutter), measured Pfa 9.54e-04
+    strong          1024 / 1024 detected (100.0%)
+    weak            1024 / 1024 detected (100.0%)
+    by SNR:  13 dB 100%  25 dB 100%
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e5_masking.csv
+Generated 1024 x 1024 'masking' map (seed 2, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 3.89 ms
+  Targets planted: 2048
+  Mean power (whole map, incl. targets): 1.3270
+  Min / max: 0.000001 / 322.035
+  Checksum: 214ebb7659fb6916
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           0.964      0.964   0.367 / 0.340 / 0.257                n/a          
+    tested cells 1028196, detections 1886, false alarms 859 (0 in clutter), measured Pfa 8.37e-04
+    strong          1024 / 1024 detected (100.0%)
+    weak               3 / 1024 detected (  0.3%)
+    by SNR:  13 dB 0%  25 dB 100%
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           7.122      7.122   0.270 / 6.508 / 0.344                n/a          
+    tested cells 1028196, detections 3000, false alarms 952 (0 in clutter), measured Pfa 9.28e-04
+    strong          1024 / 1024 detected (100.0%)
+    weak            1024 / 1024 detected (100.0%)
+    by SNR:  13 dB 100%  25 dB 100%
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e5_masking.csv
+Generated 1024 x 1024 'masking' map (seed 3, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 5.03 ms
+  Targets planted: 2048
+  Mean power (whole map, incl. targets): 1.3284
+  Min / max: 0.000001 / 327.156
+  Checksum: b13edf72e4147ef9
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           1.087      1.087   0.419 / 0.404 / 0.264                n/a          
+    tested cells 1028196, detections 1911, false alarms 886 (0 in clutter), measured Pfa 8.63e-04
+    strong          1024 / 1024 detected (100.0%)
+    weak               1 / 1024 detected (  0.1%)
+    by SNR:  13 dB 0%  25 dB 100%
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           7.304      7.304   0.384 / 6.585 / 0.335                n/a          
+    tested cells 1028196, detections 3081, false alarms 1033 (0 in clutter), measured Pfa 1.01e-03
+    strong          1024 / 1024 detected (100.0%)
+    weak            1024 / 1024 detected (100.0%)
+    by SNR:  13 dB 100%  25 dB 100%
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e5_masking.csv
+Generated 1024 x 1024 'masking' map (seed 4, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 4.47 ms
+  Targets planted: 2048
+  Mean power (whole map, incl. targets): 1.3280
+  Min / max: 0.000001 / 324.600
+  Checksum: 9583d63c74d60c8e
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           1.063      1.063   0.456 / 0.353 / 0.254                n/a          
+    tested cells 1028196, detections 1885, false alarms 860 (0 in clutter), measured Pfa 8.38e-04
+    strong          1024 / 1024 detected (100.0%)
+    weak               1 / 1024 detected (  0.1%)
+    by SNR:  13 dB 0%  25 dB 100%
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           7.099      7.099   0.425 / 6.333 / 0.341                n/a          
+    tested cells 1028196, detections 3018, false alarms 970 (0 in clutter), measured Pfa 9.45e-04
+    strong          1024 / 1024 detected (100.0%)
+    weak            1024 / 1024 detected (100.0%)
+    by SNR:  13 dB 100%  25 dB 100%
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e5_masking.csv
+Generated 1024 x 1024 'masking' map (seed 5, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 4.74 ms
+  Targets planted: 2048
+  Mean power (whole map, incl. targets): 1.3288
+  Min / max: 0.000001 / 322.437
+  Checksum: db001b4fe5349ec6
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           0.975      0.975   0.382 / 0.338 / 0.255                n/a          
+    tested cells 1028196, detections 1909, false alarms 884 (0 in clutter), measured Pfa 8.61e-04
+    strong          1024 / 1024 detected (100.0%)
+    weak               1 / 1024 detected (  0.1%)
+    by SNR:  13 dB 0%  25 dB 100%
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           7.071      7.071   0.270 / 6.500 / 0.300                n/a          
+    tested cells 1028196, detections 3061, false alarms 1013 (0 in clutter), measured Pfa 9.87e-04
+    strong          1024 / 1024 detected (100.0%)
+    weak            1024 / 1024 detected (100.0%)
+    by SNR:  13 dB 100%  25 dB 100%
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e5_masking.csv
+Generated 1024 x 1024 'masking' map (seed 1, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 6.35 ms
+  Targets planted: 2048
+  Mean power (whole map, incl. targets): 1.3291
+  Min / max: 0.000001 / 323.217
+  Checksum: 4cfd9c2163d2bc7d
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           0.969      0.969   0.395 / 0.353 / 0.221                n/a          
+    tested cells 1028196, detections 1867, false alarms 841 (0 in clutter), measured Pfa 8.20e-04
+    strong          1024 / 1024 detected (100.0%)
+    weak               2 / 1024 detected (  0.2%)
+    by SNR:  13 dB 0%  25 dB 100%
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           7.317      7.317   0.424 / 6.533 / 0.360                n/a          
+    tested cells 1028196, detections 3028, false alarms 980 (0 in clutter), measured Pfa 9.55e-04
+    strong          1024 / 1024 detected (100.0%)
+    weak            1024 / 1024 detected (100.0%)
+    by SNR:  13 dB 100%  25 dB 100%
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e5_masking.csv
+Generated 1024 x 1024 'masking' map (seed 2, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 4.04 ms
+  Targets planted: 2048
+  Mean power (whole map, incl. targets): 1.3270
+  Min / max: 0.000001 / 323.976
+  Checksum: 5a86a8a5d43c07cf
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           1.007      1.007   0.388 / 0.359 / 0.260                n/a          
+    tested cells 1028196, detections 1872, false alarms 845 (0 in clutter), measured Pfa 8.23e-04
+    strong          1024 / 1024 detected (100.0%)
+    weak               3 / 1024 detected (  0.3%)
+    by SNR:  13 dB 0%  25 dB 100%
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           7.088      7.088   0.277 / 6.551 / 0.260                n/a          
+    tested cells 1028196, detections 3002, false alarms 954 (0 in clutter), measured Pfa 9.30e-04
+    strong          1024 / 1024 detected (100.0%)
+    weak            1024 / 1024 detected (100.0%)
+    by SNR:  13 dB 100%  25 dB 100%
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e5_masking.csv
+Generated 1024 x 1024 'masking' map (seed 3, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 4.23 ms
+  Targets planted: 2048
+  Mean power (whole map, incl. targets): 1.3284
+  Min / max: 0.000001 / 323.283
+  Checksum: 6c99e9ca326ad6fb
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           0.906      0.906   0.372 / 0.308 / 0.226                n/a          
+    tested cells 1028196, detections 1904, false alarms 879 (0 in clutter), measured Pfa 8.57e-04
+    strong          1024 / 1024 detected (100.0%)
+    weak               1 / 1024 detected (  0.1%)
+    by SNR:  13 dB 0%  25 dB 100%
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           7.071      7.071   0.260 / 6.465 / 0.346                n/a          
+    tested cells 1028196, detections 3085, false alarms 1037 (0 in clutter), measured Pfa 1.01e-03
+    strong          1024 / 1024 detected (100.0%)
+    weak            1024 / 1024 detected (100.0%)
+    by SNR:  13 dB 100%  25 dB 100%
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e5_masking.csv
+Generated 1024 x 1024 'masking' map (seed 4, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 4.65 ms
+  Targets planted: 2048
+  Mean power (whole map, incl. targets): 1.3280
+  Min / max: 0.000001 / 323.112
+  Checksum: ee12fb79f653f092
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           0.935      0.935   0.366 / 0.334 / 0.236                n/a          
+    tested cells 1028196, detections 1880, false alarms 855 (0 in clutter), measured Pfa 8.33e-04
+    strong          1024 / 1024 detected (100.0%)
+    weak               1 / 1024 detected (  0.1%)
+    by SNR:  13 dB 0%  25 dB 100%
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           7.459      7.459   0.291 / 6.760 / 0.407                n/a          
+    tested cells 1028196, detections 3023, false alarms 975 (0 in clutter), measured Pfa 9.50e-04
+    strong          1024 / 1024 detected (100.0%)
+    weak            1024 / 1024 detected (100.0%)
+    by SNR:  13 dB 100%  25 dB 100%
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e5_masking.csv
+Generated 1024 x 1024 'masking' map (seed 5, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 5.90 ms
+  Targets planted: 2048
+  Mean power (whole map, incl. targets): 1.3288
+  Min / max: 0.000001 / 324.098
+  Checksum: 1f3d110091a7a4ce
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           0.847      0.847   0.364 / 0.266 / 0.217                n/a          
+    tested cells 1028196, detections 1897, false alarms 872 (0 in clutter), measured Pfa 8.50e-04
+    strong          1024 / 1024 detected (100.0%)
+    weak               1 / 1024 detected (  0.1%)
+    by SNR:  13 dB 0%  25 dB 100%
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           7.054      7.054   0.270 / 6.488 / 0.296                n/a          
+    tested cells 1028196, detections 3061, false alarms 1013 (0 in clutter), measured Pfa 9.87e-04
+    strong          1024 / 1024 detected (100.0%)
+    weak            1024 / 1024 detected (100.0%)
+    by SNR:  13 dB 100%  25 dB 100%
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e5_masking.csv
+Generated 1024 x 1024 'masking' map (seed 1, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 3.26 ms
+  Targets planted: 2048
+  Mean power (whole map, incl. targets): 1.3291
+  Min / max: 0.000001 / 323.409
+  Checksum: 004e13ee43561e7a
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           1.091      1.091   0.461 / 0.344 / 0.286                n/a          
+    tested cells 1028196, detections 1868, false alarms 842 (0 in clutter), measured Pfa 8.21e-04
+    strong          1024 / 1024 detected (100.0%)
+    weak               2 / 1024 detected (  0.2%)
+    by SNR:  13 dB 0%  25 dB 100%
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           6.850      6.850   0.282 / 6.230 / 0.338                n/a          
+    tested cells 1028196, detections 3027, false alarms 979 (0 in clutter), measured Pfa 9.54e-04
+    strong          1024 / 1024 detected (100.0%)
+    weak            1024 / 1024 detected (100.0%)
+    by SNR:  13 dB 100%  25 dB 100%
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e5_masking.csv
+Generated 1024 x 1024 'masking' map (seed 2, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 5.06 ms
+  Targets planted: 2048
+  Mean power (whole map, incl. targets): 1.3270
+  Min / max: 0.000001 / 323.090
+  Checksum: d8ee290de725f301
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           1.049      1.049   0.417 / 0.388 / 0.243                n/a          
+    tested cells 1028196, detections 1865, false alarms 838 (0 in clutter), measured Pfa 8.17e-04
+    strong          1024 / 1024 detected (100.0%)
+    weak               3 / 1024 detected (  0.3%)
+    by SNR:  13 dB 0%  25 dB 100%
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           7.447      7.447   0.545 / 6.561 / 0.341                n/a          
+    tested cells 1028196, detections 2999, false alarms 951 (0 in clutter), measured Pfa 9.27e-04
+    strong          1024 / 1024 detected (100.0%)
+    weak            1024 / 1024 detected (100.0%)
+    by SNR:  13 dB 100%  25 dB 100%
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e5_masking.csv
+Generated 1024 x 1024 'masking' map (seed 3, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 4.49 ms
+  Targets planted: 2048
+  Mean power (whole map, incl. targets): 1.3284
+  Min / max: 0.000001 / 326.435
+  Checksum: fe61189d641719ef
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           1.055      1.055   0.426 / 0.359 / 0.270                n/a          
+    tested cells 1028196, detections 1894, false alarms 869 (0 in clutter), measured Pfa 8.47e-04
+    strong          1024 / 1024 detected (100.0%)
+    weak               1 / 1024 detected (  0.1%)
+    by SNR:  13 dB 0%  25 dB 100%
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           6.949      6.949   0.288 / 6.332 / 0.329                n/a          
+    tested cells 1028196, detections 3088, false alarms 1040 (0 in clutter), measured Pfa 1.01e-03
+    strong          1024 / 1024 detected (100.0%)
+    weak            1024 / 1024 detected (100.0%)
+    by SNR:  13 dB 100%  25 dB 100%
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e5_masking.csv
+Generated 1024 x 1024 'masking' map (seed 4, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 5.80 ms
+  Targets planted: 2048
+  Mean power (whole map, incl. targets): 1.3280
+  Min / max: 0.000001 / 322.659
+  Checksum: ae9aeb7927f16537
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           0.985      0.985   0.386 / 0.337 / 0.262                n/a          
+    tested cells 1028196, detections 1886, false alarms 861 (0 in clutter), measured Pfa 8.39e-04
+    strong          1024 / 1024 detected (100.0%)
+    weak               1 / 1024 detected (  0.1%)
+    by SNR:  13 dB 0%  25 dB 100%
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           7.371      7.371   0.399 / 6.547 / 0.425                n/a          
+    tested cells 1028196, detections 3020, false alarms 972 (0 in clutter), measured Pfa 9.47e-04
+    strong          1024 / 1024 detected (100.0%)
+    weak            1024 / 1024 detected (100.0%)
+    by SNR:  13 dB 100%  25 dB 100%
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e5_masking.csv
+Generated 1024 x 1024 'masking' map (seed 5, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 5.04 ms
+  Targets planted: 2048
+  Mean power (whole map, incl. targets): 1.3288
+  Min / max: 0.000001 / 322.940
+  Checksum: da758c098a70b670
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           1.067      1.067   0.373 / 0.331 / 0.363                n/a          
+    tested cells 1028196, detections 1892, false alarms 867 (0 in clutter), measured Pfa 8.45e-04
+    strong          1024 / 1024 detected (100.0%)
+    weak               1 / 1024 detected (  0.1%)
+    by SNR:  13 dB 0%  25 dB 100%
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           7.092      7.092   0.367 / 6.354 / 0.370                n/a          
+    tested cells 1028196, detections 3058, false alarms 1010 (0 in clutter), measured Pfa 9.84e-04
+    strong          1024 / 1024 detected (100.0%)
+    weak            1024 / 1024 detected (100.0%)
+    by SNR:  13 dB 100%  25 dB 100%
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e5_masking.csv
+Generated 1024 x 1024 'masking' map (seed 1, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 3.68 ms
+  Targets planted: 2048
+  Mean power (whole map, incl. targets): 1.3291
+  Min / max: 0.000001 / 324.368
+  Checksum: a94c5b52c69cb797
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           1.093      1.093   0.472 / 0.343 / 0.278                n/a          
+    tested cells 1028196, detections 2885, false alarms 837 (0 in clutter), measured Pfa 8.16e-04
+    strong          1024 / 1024 detected (100.0%)
+    weak            1024 / 1024 detected (100.0%)
+    by SNR:  13 dB 100%  25 dB 100%
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           6.835      6.835   0.296 / 6.308 / 0.231                n/a          
+    tested cells 1028196, detections 3028, false alarms 980 (0 in clutter), measured Pfa 9.55e-04
+    strong          1024 / 1024 detected (100.0%)
+    weak            1024 / 1024 detected (100.0%)
+    by SNR:  13 dB 100%  25 dB 100%
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e5_masking.csv
+Generated 1024 x 1024 'masking' map (seed 2, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 4.85 ms
+  Targets planted: 2048
+  Mean power (whole map, incl. targets): 1.3270
+  Min / max: 0.000001 / 324.038
+  Checksum: e5fba1fb609ee4f0
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           0.946      0.946   0.360 / 0.325 / 0.261                n/a          
+    tested cells 1028196, detections 2884, false alarms 836 (0 in clutter), measured Pfa 8.15e-04
+    strong          1024 / 1024 detected (100.0%)
+    weak            1024 / 1024 detected (100.0%)
+    by SNR:  13 dB 100%  25 dB 100%
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           6.852      6.852   0.273 / 6.314 / 0.265                n/a          
+    tested cells 1028196, detections 3001, false alarms 953 (0 in clutter), measured Pfa 9.29e-04
+    strong          1024 / 1024 detected (100.0%)
+    weak            1024 / 1024 detected (100.0%)
+    by SNR:  13 dB 100%  25 dB 100%
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e5_masking.csv
+Generated 1024 x 1024 'masking' map (seed 3, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 6.81 ms
+  Targets planted: 2048
+  Mean power (whole map, incl. targets): 1.3284
+  Min / max: 0.000001 / 323.045
+  Checksum: 64897e117f6293ee
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           0.955      0.955   0.427 / 0.306 / 0.222                n/a          
+    tested cells 1028196, detections 2905, false alarms 857 (0 in clutter), measured Pfa 8.35e-04
+    strong          1024 / 1024 detected (100.0%)
+    weak            1024 / 1024 detected (100.0%)
+    by SNR:  13 dB 100%  25 dB 100%
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           7.316      7.316   0.267 / 6.741 / 0.308                n/a          
+    tested cells 1028196, detections 3083, false alarms 1035 (0 in clutter), measured Pfa 1.01e-03
+    strong          1024 / 1024 detected (100.0%)
+    weak            1024 / 1024 detected (100.0%)
+    by SNR:  13 dB 100%  25 dB 100%
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e5_masking.csv
+Generated 1024 x 1024 'masking' map (seed 4, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 5.79 ms
+  Targets planted: 2048
+  Mean power (whole map, incl. targets): 1.3280
+  Min / max: 0.000001 / 324.296
+  Checksum: 9b818c42a575ee87
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           0.945      0.945   0.368 / 0.333 / 0.243                n/a          
+    tested cells 1028196, detections 2908, false alarms 860 (0 in clutter), measured Pfa 8.38e-04
+    strong          1024 / 1024 detected (100.0%)
+    weak            1024 / 1024 detected (100.0%)
+    by SNR:  13 dB 100%  25 dB 100%
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           7.210      7.210   0.392 / 6.554 / 0.265                n/a          
+    tested cells 1028196, detections 3019, false alarms 971 (0 in clutter), measured Pfa 9.46e-04
+    strong          1024 / 1024 detected (100.0%)
+    weak            1024 / 1024 detected (100.0%)
+    by SNR:  13 dB 100%  25 dB 100%
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e5_masking.csv
+Generated 1024 x 1024 'masking' map (seed 5, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 7.81 ms
+  Targets planted: 2048
+  Mean power (whole map, incl. targets): 1.3288
+  Min / max: 0.000001 / 324.233
+  Checksum: b048c7c1dcdf9dfc
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           0.904      0.904   0.381 / 0.310 / 0.213                n/a          
+    tested cells 1028196, detections 2910, false alarms 862 (0 in clutter), measured Pfa 8.40e-04
+    strong          1024 / 1024 detected (100.0%)
+    weak            1024 / 1024 detected (100.0%)
+    by SNR:  13 dB 100%  25 dB 100%
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           7.127      7.127   0.296 / 6.567 / 0.263                n/a          
+    tested cells 1028196, detections 3056, false alarms 1008 (0 in clutter), measured Pfa 9.82e-04
+    strong          1024 / 1024 detected (100.0%)
+    weak            1024 / 1024 detected (100.0%)
+    by SNR:  13 dB 100%  25 dB 100%
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e5_masking.csv
+Generated 1024 x 1024 'masking' map (seed 1, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 6.51 ms
+  Targets planted: 2048
+  Mean power (whole map, incl. targets): 1.3291
+  Min / max: 0.000001 / 322.124
+  Checksum: d1983549d27b1360
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           1.000      1.000   0.368 / 0.378 / 0.254                n/a          
+    tested cells 1028196, detections 2884, false alarms 836 (0 in clutter), measured Pfa 8.15e-04
+    strong          1024 / 1024 detected (100.0%)
+    weak            1024 / 1024 detected (100.0%)
+    by SNR:  13 dB 100%  25 dB 100%
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           7.085      7.085   0.275 / 6.548 / 0.262                n/a          
+    tested cells 1028196, detections 3026, false alarms 978 (0 in clutter), measured Pfa 9.53e-04
+    strong          1024 / 1024 detected (100.0%)
+    weak            1024 / 1024 detected (100.0%)
+    by SNR:  13 dB 100%  25 dB 100%
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e5_masking.csv
+Generated 1024 x 1024 'masking' map (seed 2, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 13.81 ms
+  Targets planted: 2048
+  Mean power (whole map, incl. targets): 1.3270
+  Min / max: 0.000001 / 323.777
+  Checksum: 649fbdd9a0769d0d
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           0.894      0.894   0.368 / 0.316 / 0.211                n/a          
+    tested cells 1028196, detections 2875, false alarms 827 (0 in clutter), measured Pfa 8.06e-04
+    strong          1024 / 1024 detected (100.0%)
+    weak            1024 / 1024 detected (100.0%)
+    by SNR:  13 dB 100%  25 dB 100%
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda          10.797     10.797   0.276 / 10.170 / 0.351               n/a          
+    tested cells 1028196, detections 3000, false alarms 952 (0 in clutter), measured Pfa 9.28e-04
+    strong          1024 / 1024 detected (100.0%)
+    weak            1024 / 1024 detected (100.0%)
+    by SNR:  13 dB 100%  25 dB 100%
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e5_masking.csv
+Generated 1024 x 1024 'masking' map (seed 3, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 7.63 ms
+  Targets planted: 2048
+  Mean power (whole map, incl. targets): 1.3284
+  Min / max: 0.000001 / 321.914
+  Checksum: dbc189ffc41023df
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           0.906      0.906   0.371 / 0.310 / 0.226                n/a          
+    tested cells 1028196, detections 2902, false alarms 854 (0 in clutter), measured Pfa 8.32e-04
+    strong          1024 / 1024 detected (100.0%)
+    weak            1024 / 1024 detected (100.0%)
+    by SNR:  13 dB 100%  25 dB 100%
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           7.131      7.131   0.289 / 6.541 / 0.301                n/a          
+    tested cells 1028196, detections 3081, false alarms 1033 (0 in clutter), measured Pfa 1.01e-03
+    strong          1024 / 1024 detected (100.0%)
+    weak            1024 / 1024 detected (100.0%)
+    by SNR:  13 dB 100%  25 dB 100%
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e5_masking.csv
+Generated 1024 x 1024 'masking' map (seed 4, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 7.20 ms
+  Targets planted: 2048
+  Mean power (whole map, incl. targets): 1.3280
+  Min / max: 0.000001 / 324.111
+  Checksum: a6cbb1daf1c97cba
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           0.805      0.805   0.361 / 0.235 / 0.209                n/a          
+    tested cells 1028196, detections 2914, false alarms 866 (0 in clutter), measured Pfa 8.44e-04
+    strong          1024 / 1024 detected (100.0%)
+    weak            1024 / 1024 detected (100.0%)
+    by SNR:  13 dB 100%  25 dB 100%
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           6.921      6.921   0.289 / 6.298 / 0.334                n/a          
+    tested cells 1028196, detections 3027, false alarms 979 (0 in clutter), measured Pfa 9.54e-04
+    strong          1024 / 1024 detected (100.0%)
+    weak            1024 / 1024 detected (100.0%)
+    by SNR:  13 dB 100%  25 dB 100%
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e5_masking.csv
+Generated 1024 x 1024 'masking' map (seed 5, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 3.98 ms
+  Targets planted: 2048
+  Mean power (whole map, incl. targets): 1.3288
+  Min / max: 0.000001 / 322.614
+  Checksum: 958db2d3297f9450
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           0.989      0.989   0.470 / 0.315 / 0.203                n/a          
+    tested cells 1028196, detections 2906, false alarms 858 (0 in clutter), measured Pfa 8.36e-04
+    strong          1024 / 1024 detected (100.0%)
+    weak            1024 / 1024 detected (100.0%)
+    by SNR:  13 dB 100%  25 dB 100%
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           7.177      7.177   0.291 / 6.556 / 0.331                n/a          
+    tested cells 1028196, detections 3061, false alarms 1013 (0 in clutter), measured Pfa 9.87e-04
+    strong          1024 / 1024 detected (100.0%)
+    weak            1024 / 1024 detected (100.0%)
+    by SNR:  13 dB 100%  25 dB 100%
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e5_masking.csv
+Generated 1024 x 1024 'clutter' map (seed 1, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 3.81 ms
+  Targets planted: 107
+  Mean power (whole map, incl. targets): 1.0028
+  Clutter block rows 256..767, cols 256..767
+  Mean inside clutter: 1.0049 (expected about 1.0000 = mu * 10^(0.0/10), plus targets)
+  Mean outside clutter: 1.0021 (expected about 1.0000, plus targets)
+  Min / max: 0.000001 / 24.204
+  Checksum: 53e8b1d3e924aa42
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           0.919      0.919   0.361 / 0.317 / 0.241                n/a          
+    tested cells 1028196, detections 1108, false alarms 1001 (279 in clutter), measured Pfa 9.74e-04
+    clutter_inside    15 / 15   detected (100.0%)
+    edge_in           31 / 31   detected (100.0%)
+    edge_out          31 / 31   detected (100.0%)
+    noise             30 / 30   detected (100.0%)
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           7.161      7.161   0.280 / 6.594 / 0.287                n/a          
+    tested cells 1028196, detections 1121, false alarms 1014 (269 in clutter), measured Pfa 9.86e-04
+    clutter_inside    15 / 15   detected (100.0%)
+    edge_in           31 / 31   detected (100.0%)
+    edge_out          31 / 31   detected (100.0%)
+    noise             30 / 30   detected (100.0%)
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e6_clutter.csv
+Generated 1024 x 1024 'clutter' map (seed 2, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 5.46 ms
+  Targets planted: 107
+  Mean power (whole map, incl. targets): 1.0007
+  Clutter block rows 256..767, cols 256..767
+  Mean inside clutter: 1.0049 (expected about 1.0000 = mu * 10^(0.0/10), plus targets)
+  Mean outside clutter: 0.9993 (expected about 1.0000, plus targets)
+  Min / max: 0.000001 / 22.897
+  Checksum: 745aff5c5b158976
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           0.978      0.978   0.378 / 0.346 / 0.254                n/a          
+    tested cells 1028196, detections 1105, false alarms 998 (237 in clutter), measured Pfa 9.71e-04
+    clutter_inside    15 / 15   detected (100.0%)
+    edge_in           31 / 31   detected (100.0%)
+    edge_out          31 / 31   detected (100.0%)
+    noise             30 / 30   detected (100.0%)
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           7.152      7.152   0.285 / 6.555 / 0.312                n/a          
+    tested cells 1028196, detections 1090, false alarms 983 (243 in clutter), measured Pfa 9.56e-04
+    clutter_inside    15 / 15   detected (100.0%)
+    edge_in           31 / 31   detected (100.0%)
+    edge_out          31 / 31   detected (100.0%)
+    noise             30 / 30   detected (100.0%)
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e6_clutter.csv
+Generated 1024 x 1024 'clutter' map (seed 3, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 6.62 ms
+  Targets planted: 107
+  Mean power (whole map, incl. targets): 1.0022
+  Clutter block rows 256..767, cols 256..767
+  Mean inside clutter: 1.0042 (expected about 1.0000 = mu * 10^(0.0/10), plus targets)
+  Mean outside clutter: 1.0015 (expected about 1.0000, plus targets)
+  Min / max: 0.000001 / 23.802
+  Checksum: 38e8b6fe3d342672
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           0.885      0.885   0.365 / 0.308 / 0.212                n/a          
+    tested cells 1028196, detections 1147, false alarms 1040 (263 in clutter), measured Pfa 1.01e-03
+    clutter_inside    15 / 15   detected (100.0%)
+    edge_in           31 / 31   detected (100.0%)
+    edge_out          31 / 31   detected (100.0%)
+    noise             30 / 30   detected (100.0%)
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           7.102      7.102   0.275 / 6.551 / 0.276                n/a          
+    tested cells 1028196, detections 1169, false alarms 1062 (275 in clutter), measured Pfa 1.03e-03
+    clutter_inside    15 / 15   detected (100.0%)
+    edge_in           31 / 31   detected (100.0%)
+    edge_out          31 / 31   detected (100.0%)
+    noise             30 / 30   detected (100.0%)
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e6_clutter.csv
+Generated 1024 x 1024 'clutter' map (seed 4, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 6.88 ms
+  Targets planted: 107
+  Mean power (whole map, incl. targets): 1.0017
+  Clutter block rows 256..767, cols 256..767
+  Mean inside clutter: 1.0026 (expected about 1.0000 = mu * 10^(0.0/10), plus targets)
+  Mean outside clutter: 1.0014 (expected about 1.0000, plus targets)
+  Min / max: 0.000001 / 23.999
+  Checksum: 27f1d7aef9161096
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           0.867      0.867   0.344 / 0.304 / 0.219                n/a          
+    tested cells 1028196, detections 1111, false alarms 1004 (251 in clutter), measured Pfa 9.77e-04
+    clutter_inside    15 / 15   detected (100.0%)
+    edge_in           31 / 31   detected (100.0%)
+    edge_out          31 / 31   detected (100.0%)
+    noise             30 / 30   detected (100.0%)
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           7.267      7.267   0.274 / 6.534 / 0.459                n/a          
+    tested cells 1028196, detections 1114, false alarms 1007 (254 in clutter), measured Pfa 9.79e-04
+    clutter_inside    15 / 15   detected (100.0%)
+    edge_in           31 / 31   detected (100.0%)
+    edge_out          31 / 31   detected (100.0%)
+    noise             30 / 30   detected (100.0%)
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e6_clutter.csv
+Generated 1024 x 1024 'clutter' map (seed 5, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 3.85 ms
+  Targets planted: 107
+  Mean power (whole map, incl. targets): 1.0026
+  Clutter block rows 256..767, cols 256..767
+  Mean inside clutter: 1.0030 (expected about 1.0000 = mu * 10^(0.0/10), plus targets)
+  Mean outside clutter: 1.0024 (expected about 1.0000, plus targets)
+  Min / max: 0.000001 / 25.621
+  Checksum: 33b7b60d92e19492
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           0.979      0.979   0.438 / 0.309 / 0.233                n/a          
+    tested cells 1028196, detections 1130, false alarms 1023 (277 in clutter), measured Pfa 9.95e-04
+    clutter_inside    15 / 15   detected (100.0%)
+    edge_in           31 / 31   detected (100.0%)
+    edge_out          31 / 31   detected (100.0%)
+    noise             30 / 30   detected (100.0%)
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           7.163      7.163   0.291 / 6.525 / 0.347                n/a          
+    tested cells 1028196, detections 1142, false alarms 1035 (277 in clutter), measured Pfa 1.01e-03
+    clutter_inside    15 / 15   detected (100.0%)
+    edge_in           31 / 31   detected (100.0%)
+    edge_out          31 / 31   detected (100.0%)
+    noise             30 / 30   detected (100.0%)
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e6_clutter.csv
+Generated 1024 x 1024 'clutter' map (seed 1, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 3.94 ms
+  Targets planted: 107
+  Mean power (whole map, incl. targets): 1.5461
+  Clutter block rows 256..767, cols 256..767
+  Mean inside clutter: 3.1778 (expected about 3.1623 = mu * 10^(5.0/10), plus targets)
+  Mean outside clutter: 1.0021 (expected about 1.0000, plus targets)
+  Min / max: 0.000001 / 76.539
+  Checksum: 9d34ce47afc75678
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           0.937      0.937   0.374 / 0.318 / 0.245                n/a          
+    tested cells 1028196, detections 1126, false alarms 1019 (302 in clutter), measured Pfa 9.91e-04
+    clutter_inside    15 / 15   detected (100.0%)
+    edge_in           31 / 31   detected (100.0%)
+    edge_out          31 / 31   detected (100.0%)
+    noise             30 / 30   detected (100.0%)
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           7.222      7.222   0.281 / 6.611 / 0.329                n/a          
+    tested cells 1028196, detections 1156, false alarms 1049 (308 in clutter), measured Pfa 1.02e-03
+    clutter_inside    15 / 15   detected (100.0%)
+    edge_in           31 / 31   detected (100.0%)
+    edge_out          31 / 31   detected (100.0%)
+    noise             30 / 30   detected (100.0%)
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e6_clutter.csv
+Generated 1024 x 1024 'clutter' map (seed 2, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 5.80 ms
+  Targets planted: 107
+  Mean power (whole map, incl. targets): 1.5439
+  Clutter block rows 256..767, cols 256..767
+  Mean inside clutter: 3.1777 (expected about 3.1623 = mu * 10^(5.0/10), plus targets)
+  Mean outside clutter: 0.9993 (expected about 1.0000, plus targets)
+  Min / max: 0.000002 / 72.054
+  Checksum: ddb3c3c6f019ce37
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           0.898      0.898   0.361 / 0.320 / 0.216                n/a          
+    tested cells 1028196, detections 1131, false alarms 1024 (270 in clutter), measured Pfa 9.96e-04
+    clutter_inside    15 / 15   detected (100.0%)
+    edge_in           31 / 31   detected (100.0%)
+    edge_out          31 / 31   detected (100.0%)
+    noise             30 / 30   detected (100.0%)
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           7.306      7.306   0.283 / 6.609 / 0.414                n/a          
+    tested cells 1028196, detections 1130, false alarms 1023 (290 in clutter), measured Pfa 9.95e-04
+    clutter_inside    15 / 15   detected (100.0%)
+    edge_in           31 / 31   detected (100.0%)
+    edge_out          31 / 31   detected (100.0%)
+    noise             30 / 30   detected (100.0%)
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e6_clutter.csv
+Generated 1024 x 1024 'clutter' map (seed 3, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 5.13 ms
+  Targets planted: 107
+  Mean power (whole map, incl. targets): 1.5450
+  Clutter block rows 256..767, cols 256..767
+  Mean inside clutter: 3.1756 (expected about 3.1623 = mu * 10^(5.0/10), plus targets)
+  Mean outside clutter: 1.0015 (expected about 1.0000, plus targets)
+  Min / max: 0.000001 / 75.267
+  Checksum: 0ec3e3bd8f6ff833
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           0.957      0.957   0.418 / 0.312 / 0.227                n/a          
+    tested cells 1028196, detections 1169, false alarms 1062 (293 in clutter), measured Pfa 1.03e-03
+    clutter_inside    15 / 15   detected (100.0%)
+    edge_in           31 / 31   detected (100.0%)
+    edge_out          31 / 31   detected (100.0%)
+    noise             30 / 30   detected (100.0%)
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           7.504      7.504   0.273 / 6.856 / 0.375                n/a          
+    tested cells 1028196, detections 1198, false alarms 1091 (314 in clutter), measured Pfa 1.06e-03
+    clutter_inside    15 / 15   detected (100.0%)
+    edge_in           31 / 31   detected (100.0%)
+    edge_out          31 / 31   detected (100.0%)
+    noise             30 / 30   detected (100.0%)
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e6_clutter.csv
+Generated 1024 x 1024 'clutter' map (seed 4, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 4.88 ms
+  Targets planted: 107
+  Mean power (whole map, incl. targets): 1.5437
+  Clutter block rows 256..767, cols 256..767
+  Mean inside clutter: 3.1706 (expected about 3.1623 = mu * 10^(5.0/10), plus targets)
+  Mean outside clutter: 1.0014 (expected about 1.0000, plus targets)
+  Min / max: 0.000001 / 73.094
+  Checksum: 92e2c9575a4a715d
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           1.068      1.068   0.450 / 0.346 / 0.273                n/a          
+    tested cells 1028196, detections 1141, false alarms 1034 (286 in clutter), measured Pfa 1.01e-03
+    clutter_inside    15 / 15   detected (100.0%)
+    edge_in           31 / 31   detected (100.0%)
+    edge_out          31 / 31   detected (100.0%)
+    noise             30 / 30   detected (100.0%)
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           7.239      7.239   0.254 / 6.616 / 0.369                n/a          
+    tested cells 1028196, detections 1150, false alarms 1043 (298 in clutter), measured Pfa 1.01e-03
+    clutter_inside    15 / 15   detected (100.0%)
+    edge_in           31 / 31   detected (100.0%)
+    edge_out          31 / 31   detected (100.0%)
+    noise             30 / 30   detected (100.0%)
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e6_clutter.csv
+Generated 1024 x 1024 'clutter' map (seed 5, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 3.86 ms
+  Targets planted: 107
+  Mean power (whole map, incl. targets): 1.5448
+  Clutter block rows 256..767, cols 256..767
+  Mean inside clutter: 3.1718 (expected about 3.1623 = mu * 10^(5.0/10), plus targets)
+  Mean outside clutter: 1.0024 (expected about 1.0000, plus targets)
+  Min / max: 0.000001 / 76.799
+  Checksum: dcc2f0055efe278a
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           0.944      0.944   0.407 / 0.313 / 0.223                n/a          
+    tested cells 1028196, detections 1160, false alarms 1053 (311 in clutter), measured Pfa 1.02e-03
+    clutter_inside    15 / 15   detected (100.0%)
+    edge_in           31 / 31   detected (100.0%)
+    edge_out          31 / 31   detected (100.0%)
+    noise             30 / 30   detected (100.0%)
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda          10.816     10.816   0.339 / 10.167 / 0.310               n/a          
+    tested cells 1028196, detections 1181, false alarms 1074 (323 in clutter), measured Pfa 1.04e-03
+    clutter_inside    15 / 15   detected (100.0%)
+    edge_in           31 / 31   detected (100.0%)
+    edge_out          31 / 31   detected (100.0%)
+    noise             30 / 30   detected (100.0%)
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e6_clutter.csv
+Generated 1024 x 1024 'clutter' map (seed 1, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 5.69 ms
+  Targets planted: 107
+  Mean power (whole map, incl. targets): 3.2639
+  Clutter block rows 256..767, cols 256..767
+  Mean inside clutter: 10.0491 (expected about 10.0000 = mu * 10^(10.0/10), plus targets)
+  Mean outside clutter: 1.0021 (expected about 1.0000, plus targets)
+  Min / max: 0.000001 / 242.037
+  Checksum: 26bf4a8d65aac5ea
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           0.884      0.884   0.366 / 0.308 / 0.209                n/a          
+    tested cells 1028196, detections 1120, false alarms 1044 (329 in clutter), measured Pfa 1.02e-03
+    clutter_inside    15 / 15   detected (100.0%)
+    edge_in           31 / 31   detected (100.0%)
+    edge_out           0 / 31   detected (  0.0%)
+    noise             30 / 30   detected (100.0%)
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           7.317      7.317   0.342 / 6.709 / 0.266                n/a          
+    tested cells 1028196, detections 1167, false alarms 1086 (345 in clutter), measured Pfa 1.06e-03
+    clutter_inside    15 / 15   detected (100.0%)
+    edge_in           31 / 31   detected (100.0%)
+    edge_out           5 / 31   detected ( 16.1%)
+    noise             30 / 30   detected (100.0%)
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e6_clutter.csv
+Generated 1024 x 1024 'clutter' map (seed 2, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 4.88 ms
+  Targets planted: 107
+  Mean power (whole map, incl. targets): 3.2617
+  Clutter block rows 256..767, cols 256..767
+  Mean inside clutter: 10.0487 (expected about 10.0000 = mu * 10^(10.0/10), plus targets)
+  Mean outside clutter: 0.9993 (expected about 1.0000, plus targets)
+  Min / max: 0.000006 / 227.855
+  Checksum: 30ff53d4fcd48dd2
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           0.912      0.912   0.390 / 0.303 / 0.219                n/a          
+    tested cells 1028196, detections 1139, false alarms 1063 (309 in clutter), measured Pfa 1.03e-03
+    clutter_inside    15 / 15   detected (100.0%)
+    edge_in           31 / 31   detected (100.0%)
+    edge_out           0 / 31   detected (  0.0%)
+    noise             30 / 30   detected (100.0%)
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           6.967      6.967   0.247 / 6.456 / 0.264                n/a          
+    tested cells 1028196, detections 1147, false alarms 1057 (326 in clutter), measured Pfa 1.03e-03
+    clutter_inside    15 / 15   detected (100.0%)
+    edge_in           31 / 31   detected (100.0%)
+    edge_out          14 / 31   detected ( 45.2%)
+    noise             30 / 30   detected (100.0%)
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e6_clutter.csv
+Generated 1024 x 1024 'clutter' map (seed 3, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 5.67 ms
+  Targets planted: 107
+  Mean power (whole map, incl. targets): 3.2617
+  Clutter block rows 256..767, cols 256..767
+  Mean inside clutter: 10.0422 (expected about 10.0000 = mu * 10^(10.0/10), plus targets)
+  Mean outside clutter: 1.0015 (expected about 1.0000, plus targets)
+  Min / max: 0.000001 / 238.016
+  Checksum: 1b63897dd6d70095
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           0.914      0.914   0.380 / 0.312 / 0.221                n/a          
+    tested cells 1028196, detections 1172, false alarms 1096 (328 in clutter), measured Pfa 1.07e-03
+    clutter_inside    15 / 15   detected (100.0%)
+    edge_in           31 / 31   detected (100.0%)
+    edge_out           0 / 31   detected (  0.0%)
+    noise             30 / 30   detected (100.0%)
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           7.551      7.551   0.475 / 6.800 / 0.275                n/a          
+    tested cells 1028196, detections 1211, false alarms 1129 (353 in clutter), measured Pfa 1.10e-03
+    clutter_inside    15 / 15   detected (100.0%)
+    edge_in           31 / 31   detected (100.0%)
+    edge_out           6 / 31   detected ( 19.4%)
+    noise             30 / 30   detected (100.0%)
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e6_clutter.csv
+Generated 1024 x 1024 'clutter' map (seed 4, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 4.48 ms
+  Targets planted: 107
+  Mean power (whole map, incl. targets): 3.2577
+  Clutter block rows 256..767, cols 256..767
+  Mean inside clutter: 10.0263 (expected about 10.0000 = mu * 10^(10.0/10), plus targets)
+  Mean outside clutter: 1.0014 (expected about 1.0000, plus targets)
+  Min / max: 0.000001 / 231.143
+  Checksum: aeb8de4bbd2050cf
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           0.962      0.962   0.372 / 0.332 / 0.258                n/a          
+    tested cells 1028196, detections 1140, false alarms 1064 (316 in clutter), measured Pfa 1.03e-03
+    clutter_inside    15 / 15   detected (100.0%)
+    edge_in           31 / 31   detected (100.0%)
+    edge_out           0 / 31   detected (  0.0%)
+    noise             30 / 30   detected (100.0%)
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           7.278      7.278   0.287 / 6.681 / 0.310                n/a          
+    tested cells 1028196, detections 1171, false alarms 1082 (337 in clutter), measured Pfa 1.05e-03
+    clutter_inside    15 / 15   detected (100.0%)
+    edge_in           31 / 31   detected (100.0%)
+    edge_out          13 / 31   detected ( 41.9%)
+    noise             30 / 30   detected (100.0%)
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e6_clutter.csv
+Generated 1024 x 1024 'clutter' map (seed 5, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 4.39 ms
+  Targets planted: 107
+  Mean power (whole map, incl. targets): 3.2593
+  Clutter block rows 256..767, cols 256..767
+  Mean inside clutter: 10.0300 (expected about 10.0000 = mu * 10^(10.0/10), plus targets)
+  Mean outside clutter: 1.0024 (expected about 1.0000, plus targets)
+  Min / max: 0.000001 / 242.859
+  Checksum: 3ebbf1f59126cc4c
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           0.892      0.892   0.370 / 0.309 / 0.213                n/a          
+    tested cells 1028196, detections 1155, false alarms 1079 (337 in clutter), measured Pfa 1.05e-03
+    clutter_inside    15 / 15   detected (100.0%)
+    edge_in           31 / 31   detected (100.0%)
+    edge_out           0 / 31   detected (  0.0%)
+    noise             30 / 30   detected (100.0%)
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           7.287      7.287   0.362 / 6.565 / 0.359                n/a          
+    tested cells 1028196, detections 1188, false alarms 1108 (358 in clutter), measured Pfa 1.08e-03
+    clutter_inside    15 / 15   detected (100.0%)
+    edge_in           31 / 31   detected (100.0%)
+    edge_out           4 / 31   detected ( 12.9%)
+    noise             30 / 30   detected (100.0%)
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e6_clutter.csv
+Generated 1024 x 1024 'clutter' map (seed 1, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 5.62 ms
+  Targets planted: 107
+  Mean power (whole map, incl. targets): 8.6961
+  Clutter block rows 256..767, cols 256..767
+  Mean inside clutter: 31.7780 (expected about 31.6228 = mu * 10^(15.0/10), plus targets)
+  Mean outside clutter: 1.0021 (expected about 1.0000, plus targets)
+  Min / max: 0.000001 / 765.388
+  Checksum: afa7f9967f7791ca
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           0.899      0.899   0.370 / 0.301 / 0.228                n/a          
+    tested cells 1028196, detections 1137, false alarms 1061 (346 in clutter), measured Pfa 1.03e-03
+    clutter_inside    15 / 15   detected (100.0%)
+    edge_in           31 / 31   detected (100.0%)
+    edge_out           0 / 31   detected (  0.0%)
+    noise             30 / 30   detected (100.0%)
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           6.930      6.930   0.277 / 6.401 / 0.252                n/a          
+    tested cells 1028196, detections 1168, false alarms 1092 (351 in clutter), measured Pfa 1.06e-03
+    clutter_inside    15 / 15   detected (100.0%)
+    edge_in           31 / 31   detected (100.0%)
+    edge_out           0 / 31   detected (  0.0%)
+    noise             30 / 30   detected (100.0%)
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e6_clutter.csv
+Generated 1024 x 1024 'clutter' map (seed 2, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 3.59 ms
+  Targets planted: 107
+  Mean power (whole map, incl. targets): 8.6937
+  Clutter block rows 256..767, cols 256..767
+  Mean inside clutter: 31.7767 (expected about 31.6228 = mu * 10^(15.0/10), plus targets)
+  Mean outside clutter: 0.9993 (expected about 1.0000, plus targets)
+  Min / max: 0.000007 / 720.542
+  Checksum: fee74a80b59c41c5
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           0.966      0.966   0.373 / 0.335 / 0.259                n/a          
+    tested cells 1028196, detections 1154, false alarms 1078 (324 in clutter), measured Pfa 1.05e-03
+    clutter_inside    15 / 15   detected (100.0%)
+    edge_in           31 / 31   detected (100.0%)
+    edge_out           0 / 31   detected (  0.0%)
+    noise             30 / 30   detected (100.0%)
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           7.501      7.501   0.320 / 6.867 / 0.314                n/a          
+    tested cells 1028196, detections 1143, false alarms 1067 (336 in clutter), measured Pfa 1.04e-03
+    clutter_inside    15 / 15   detected (100.0%)
+    edge_in           31 / 31   detected (100.0%)
+    edge_out           0 / 31   detected (  0.0%)
+    noise             30 / 30   detected (100.0%)
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e6_clutter.csv
+Generated 1024 x 1024 'clutter' map (seed 3, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 4.96 ms
+  Targets planted: 107
+  Mean power (whole map, incl. targets): 8.6902
+  Clutter block rows 256..767, cols 256..767
+  Mean inside clutter: 31.7562 (expected about 31.6228 = mu * 10^(15.0/10), plus targets)
+  Mean outside clutter: 1.0015 (expected about 1.0000, plus targets)
+  Min / max: 0.000001 / 752.672
+  Checksum: ddd462971b80a806
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           0.966      0.966   0.369 / 0.343 / 0.253                n/a          
+    tested cells 1028196, detections 1184, false alarms 1108 (340 in clutter), measured Pfa 1.08e-03
+    clutter_inside    15 / 15   detected (100.0%)
+    edge_in           31 / 31   detected (100.0%)
+    edge_out           0 / 31   detected (  0.0%)
+    noise             30 / 30   detected (100.0%)
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           7.146      7.146   0.304 / 6.564 / 0.278                n/a          
+    tested cells 1028196, detections 1208, false alarms 1132 (356 in clutter), measured Pfa 1.10e-03
+    clutter_inside    15 / 15   detected (100.0%)
+    edge_in           31 / 31   detected (100.0%)
+    edge_out           0 / 31   detected (  0.0%)
+    noise             30 / 30   detected (100.0%)
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e6_clutter.csv
+Generated 1024 x 1024 'clutter' map (seed 4, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 8.74 ms
+  Targets planted: 107
+  Mean power (whole map, incl. targets): 8.6776
+  Clutter block rows 256..767, cols 256..767
+  Mean inside clutter: 31.7061 (expected about 31.6228 = mu * 10^(15.0/10), plus targets)
+  Mean outside clutter: 1.0014 (expected about 1.0000, plus targets)
+  Min / max: 0.000001 / 730.939
+  Checksum: cbb072ddc7b392d9
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           1.020      1.020   0.474 / 0.314 / 0.232                n/a          
+    tested cells 1028196, detections 1159, false alarms 1083 (335 in clutter), measured Pfa 1.05e-03
+    clutter_inside    15 / 15   detected (100.0%)
+    edge_in           31 / 31   detected (100.0%)
+    edge_out           0 / 31   detected (  0.0%)
+    noise             30 / 30   detected (100.0%)
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           6.955      6.955   0.294 / 6.313 / 0.348                n/a          
+    tested cells 1028196, detections 1163, false alarms 1087 (342 in clutter), measured Pfa 1.06e-03
+    clutter_inside    15 / 15   detected (100.0%)
+    edge_in           31 / 31   detected (100.0%)
+    edge_out           0 / 31   detected (  0.0%)
+    noise             30 / 30   detected (100.0%)
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e6_clutter.csv
+Generated 1024 x 1024 'clutter' map (seed 5, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 4.23 ms
+  Targets planted: 107
+  Mean power (whole map, incl. targets): 8.6813
+  Clutter block rows 256..767, cols 256..767
+  Mean inside clutter: 31.7177 (expected about 31.6228 = mu * 10^(15.0/10), plus targets)
+  Mean outside clutter: 1.0024 (expected about 1.0000, plus targets)
+  Min / max: 0.000001 / 767.989
+  Checksum: 0ec4dc5eba20cc5a
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           0.900      0.900   0.419 / 0.235 / 0.246                n/a          
+    tested cells 1028196, detections 1170, false alarms 1094 (352 in clutter), measured Pfa 1.06e-03
+    clutter_inside    15 / 15   detected (100.0%)
+    edge_in           31 / 31   detected (100.0%)
+    edge_out           0 / 31   detected (  0.0%)
+    noise             30 / 30   detected (100.0%)
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           6.966      6.966   0.335 / 6.333 / 0.298                n/a          
+    tested cells 1028196, detections 1190, false alarms 1114 (364 in clutter), measured Pfa 1.08e-03
+    clutter_inside    15 / 15   detected (100.0%)
+    edge_in           31 / 31   detected (100.0%)
+    edge_out           0 / 31   detected (  0.0%)
+    noise             30 / 30   detected (100.0%)
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e6_clutter.csv
+Generated 1024 x 1024 'clutter' map (seed 1, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 3.58 ms
+  Targets planted: 107
+  Mean power (whole map, incl. targets): 25.8743
+  Clutter block rows 256..767, cols 256..767
+  Mean inside clutter: 100.4908 (expected about 100.0000 = mu * 10^(20.0/10), plus targets)
+  Mean outside clutter: 1.0021 (expected about 1.0000, plus targets)
+  Min / max: 0.000001 / 2420.370
+  Checksum: c8c8d36a64f8eb33
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           0.903      0.903   0.377 / 0.307 / 0.219                n/a          
+    tested cells 1028196, detections 1144, false alarms 1068 (353 in clutter), measured Pfa 1.04e-03
+    clutter_inside    15 / 15   detected (100.0%)
+    edge_in           31 / 31   detected (100.0%)
+    edge_out           0 / 31   detected (  0.0%)
+    noise             30 / 30   detected (100.0%)
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           6.897      6.897   0.297 / 6.330 / 0.270                n/a          
+    tested cells 1028196, detections 1168, false alarms 1092 (351 in clutter), measured Pfa 1.06e-03
+    clutter_inside    15 / 15   detected (100.0%)
+    edge_in           31 / 31   detected (100.0%)
+    edge_out           0 / 31   detected (  0.0%)
+    noise             30 / 30   detected (100.0%)
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e6_clutter.csv
+Generated 1024 x 1024 'clutter' map (seed 2, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 4.37 ms
+  Targets planted: 107
+  Mean power (whole map, incl. targets): 25.8712
+  Clutter block rows 256..767, cols 256..767
+  Mean inside clutter: 100.4866 (expected about 100.0000 = mu * 10^(20.0/10), plus targets)
+  Mean outside clutter: 0.9993 (expected about 1.0000, plus targets)
+  Min / max: 0.000007 / 2278.553
+  Checksum: 2cc74d3ffa72a954
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           0.924      0.924   0.382 / 0.313 / 0.228                n/a          
+    tested cells 1028196, detections 1161, false alarms 1085 (331 in clutter), measured Pfa 1.06e-03
+    clutter_inside    15 / 15   detected (100.0%)
+    edge_in           31 / 31   detected (100.0%)
+    edge_out           0 / 31   detected (  0.0%)
+    noise             30 / 30   detected (100.0%)
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           7.205      7.205   0.284 / 6.580 / 0.341                n/a          
+    tested cells 1028196, detections 1143, false alarms 1067 (336 in clutter), measured Pfa 1.04e-03
+    clutter_inside    15 / 15   detected (100.0%)
+    edge_in           31 / 31   detected (100.0%)
+    edge_out           0 / 31   detected (  0.0%)
+    noise             30 / 30   detected (100.0%)
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e6_clutter.csv
+Generated 1024 x 1024 'clutter' map (seed 3, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 4.90 ms
+  Targets planted: 107
+  Mean power (whole map, incl. targets): 25.8566
+  Clutter block rows 256..767, cols 256..767
+  Mean inside clutter: 100.4219 (expected about 100.0000 = mu * 10^(20.0/10), plus targets)
+  Mean outside clutter: 1.0015 (expected about 1.0000, plus targets)
+  Min / max: 0.000001 / 2380.157
+  Checksum: abb2dd84bcf04015
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           1.086      1.086   0.465 / 0.353 / 0.269                n/a          
+    tested cells 1028196, detections 1190, false alarms 1114 (346 in clutter), measured Pfa 1.08e-03
+    clutter_inside    15 / 15   detected (100.0%)
+    edge_in           31 / 31   detected (100.0%)
+    edge_out           0 / 31   detected (  0.0%)
+    noise             30 / 30   detected (100.0%)
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           7.153      7.153   0.283 / 6.602 / 0.268                n/a          
+    tested cells 1028196, detections 1209, false alarms 1133 (357 in clutter), measured Pfa 1.10e-03
+    clutter_inside    15 / 15   detected (100.0%)
+    edge_in           31 / 31   detected (100.0%)
+    edge_out           0 / 31   detected (  0.0%)
+    noise             30 / 30   detected (100.0%)
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e6_clutter.csv
+Generated 1024 x 1024 'clutter' map (seed 4, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 3.87 ms
+  Targets planted: 107
+  Mean power (whole map, incl. targets): 25.8169
+  Clutter block rows 256..767, cols 256..767
+  Mean inside clutter: 100.2635 (expected about 100.0000 = mu * 10^(20.0/10), plus targets)
+  Mean outside clutter: 1.0014 (expected about 1.0000, plus targets)
+  Min / max: 0.000001 / 2311.434
+  Checksum: c01303ba95ed5347
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           0.899      0.899   0.368 / 0.311 / 0.220                n/a          
+    tested cells 1028196, detections 1165, false alarms 1089 (341 in clutter), measured Pfa 1.06e-03
+    clutter_inside    15 / 15   detected (100.0%)
+    edge_in           31 / 31   detected (100.0%)
+    edge_out           0 / 31   detected (  0.0%)
+    noise             30 / 30   detected (100.0%)
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           7.179      7.179   0.280 / 6.565 / 0.335                n/a          
+    tested cells 1028196, detections 1165, false alarms 1089 (344 in clutter), measured Pfa 1.06e-03
+    clutter_inside    15 / 15   detected (100.0%)
+    edge_in           31 / 31   detected (100.0%)
+    edge_out           0 / 31   detected (  0.0%)
+    noise             30 / 30   detected (100.0%)
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e6_clutter.csv
+Generated 1024 x 1024 'clutter' map (seed 5, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 5.30 ms
+  Targets planted: 107
+  Mean power (whole map, incl. targets): 25.8269
+  Clutter block rows 256..767, cols 256..767
+  Mean inside clutter: 100.3002 (expected about 100.0000 = mu * 10^(20.0/10), plus targets)
+  Mean outside clutter: 1.0024 (expected about 1.0000, plus targets)
+  Min / max: 0.000001 / 2428.594
+  Checksum: a7da4018c77d995f
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           1.051      1.051   0.357 / 0.444 / 0.250                n/a          
+    tested cells 1028196, detections 1176, false alarms 1100 (358 in clutter), measured Pfa 1.07e-03
+    clutter_inside    15 / 15   detected (100.0%)
+    edge_in           31 / 31   detected (100.0%)
+    edge_out           0 / 31   detected (  0.0%)
+    noise             30 / 30   detected (100.0%)
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           7.129      7.129   0.261 / 6.573 / 0.295                n/a          
+    tested cells 1028196, detections 1193, false alarms 1117 (367 in clutter), measured Pfa 1.09e-03
+    clutter_inside    15 / 15   detected (100.0%)
+    edge_in           31 / 31   detected (100.0%)
+    edge_out           0 / 31   detected (  0.0%)
+    noise             30 / 30   detected (100.0%)
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e6_clutter.csv
+Generated 1024 x 1024 'clutter' map (seed 1, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 5.05 ms
+  Targets planted: 107
+  Mean power (whole map, incl. targets): 80.1965
+  Clutter block rows 256..767, cols 256..767
+  Mean inside clutter: 317.7797 (expected about 316.2278 = mu * 10^(25.0/10), plus targets)
+  Mean outside clutter: 1.0021 (expected about 1.0000, plus targets)
+  Min / max: 0.000001 / 7653.881
+  Checksum: 07f755d39684ca14
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           0.987      0.987   0.356 / 0.380 / 0.252                n/a          
+    tested cells 1028196, detections 1146, false alarms 1070 (355 in clutter), measured Pfa 1.04e-03
+    clutter_inside    15 / 15   detected (100.0%)
+    edge_in           31 / 31   detected (100.0%)
+    edge_out           0 / 31   detected (  0.0%)
+    noise             30 / 30   detected (100.0%)
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           7.096      7.096   0.267 / 6.490 / 0.339                n/a          
+    tested cells 1028196, detections 1168, false alarms 1092 (351 in clutter), measured Pfa 1.06e-03
+    clutter_inside    15 / 15   detected (100.0%)
+    edge_in           31 / 31   detected (100.0%)
+    edge_out           0 / 31   detected (  0.0%)
+    noise             30 / 30   detected (100.0%)
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e6_clutter.csv
+Generated 1024 x 1024 'clutter' map (seed 2, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 5.53 ms
+  Targets planted: 107
+  Mean power (whole map, incl. targets): 80.1912
+  Clutter block rows 256..767, cols 256..767
+  Mean inside clutter: 317.7666 (expected about 316.2278 = mu * 10^(25.0/10), plus targets)
+  Mean outside clutter: 0.9993 (expected about 1.0000, plus targets)
+  Min / max: 0.000007 / 7205.416
+  Checksum: 5a0c5b997205ee49
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           0.800      0.800   0.369 / 0.229 / 0.202                n/a          
+    tested cells 1028196, detections 1163, false alarms 1087 (333 in clutter), measured Pfa 1.06e-03
+    clutter_inside    15 / 15   detected (100.0%)
+    edge_in           31 / 31   detected (100.0%)
+    edge_out           0 / 31   detected (  0.0%)
+    noise             30 / 30   detected (100.0%)
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           7.045      7.045   0.307 / 6.505 / 0.233                n/a          
+    tested cells 1028196, detections 1143, false alarms 1067 (336 in clutter), measured Pfa 1.04e-03
+    clutter_inside    15 / 15   detected (100.0%)
+    edge_in           31 / 31   detected (100.0%)
+    edge_out           0 / 31   detected (  0.0%)
+    noise             30 / 30   detected (100.0%)
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e6_clutter.csv
+Generated 1024 x 1024 'clutter' map (seed 3, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 3.63 ms
+  Targets planted: 107
+  Mean power (whole map, incl. targets): 80.1416
+  Clutter block rows 256..767, cols 256..767
+  Mean inside clutter: 317.5618 (expected about 316.2278 = mu * 10^(25.0/10), plus targets)
+  Mean outside clutter: 1.0015 (expected about 1.0000, plus targets)
+  Min / max: 0.000001 / 7526.717
+  Checksum: e175f47e77c80e2b
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           0.960      0.960   0.374 / 0.329 / 0.257                n/a          
+    tested cells 1028196, detections 1191, false alarms 1115 (347 in clutter), measured Pfa 1.08e-03
+    clutter_inside    15 / 15   detected (100.0%)
+    edge_in           31 / 31   detected (100.0%)
+    edge_out           0 / 31   detected (  0.0%)
+    noise             30 / 30   detected (100.0%)
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           7.165      7.165   0.271 / 6.557 / 0.337                n/a          
+    tested cells 1028196, detections 1209, false alarms 1133 (357 in clutter), measured Pfa 1.10e-03
+    clutter_inside    15 / 15   detected (100.0%)
+    edge_in           31 / 31   detected (100.0%)
+    edge_out           0 / 31   detected (  0.0%)
+    noise             30 / 30   detected (100.0%)
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e6_clutter.csv
+Generated 1024 x 1024 'clutter' map (seed 4, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 5.36 ms
+  Targets planted: 107
+  Mean power (whole map, incl. targets): 80.0163
+  Clutter block rows 256..767, cols 256..767
+  Mean inside clutter: 317.0610 (expected about 316.2278 = mu * 10^(25.0/10), plus targets)
+  Mean outside clutter: 1.0014 (expected about 1.0000, plus targets)
+  Min / max: 0.000001 / 7309.395
+  Checksum: 35a2bfaab6498e6e
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           0.873      0.873   0.346 / 0.314 / 0.213                n/a          
+    tested cells 1028196, detections 1166, false alarms 1090 (342 in clutter), measured Pfa 1.06e-03
+    clutter_inside    15 / 15   detected (100.0%)
+    edge_in           31 / 31   detected (100.0%)
+    edge_out           0 / 31   detected (  0.0%)
+    noise             30 / 30   detected (100.0%)
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           7.148      7.148   0.289 / 6.527 / 0.332                n/a          
+    tested cells 1028196, detections 1165, false alarms 1089 (344 in clutter), measured Pfa 1.06e-03
+    clutter_inside    15 / 15   detected (100.0%)
+    edge_in           31 / 31   detected (100.0%)
+    edge_out           0 / 31   detected (  0.0%)
+    noise             30 / 30   detected (100.0%)
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e6_clutter.csv
+Generated 1024 x 1024 'clutter' map (seed 5, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 5.33 ms
+  Targets planted: 107
+  Mean power (whole map, incl. targets): 80.0461
+  Clutter block rows 256..767, cols 256..767
+  Mean inside clutter: 317.1772 (expected about 316.2278 = mu * 10^(25.0/10), plus targets)
+  Mean outside clutter: 1.0024 (expected about 1.0000, plus targets)
+  Min / max: 0.000001 / 7679.889
+  Checksum: 3d306343d65db007
+  Saved: C:\Builds\cfar-runs\exp\last_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           1.066      1.066   0.478 / 0.337 / 0.251                n/a          
+    tested cells 1028196, detections 1176, false alarms 1100 (358 in clutter), measured Pfa 1.07e-03
+    clutter_inside    15 / 15   detected (100.0%)
+    edge_in           31 / 31   detected (100.0%)
+    edge_out           0 / 31   detected (  0.0%)
+    noise             30 / 30   detected (100.0%)
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda           7.308      7.308   0.352 / 6.631 / 0.325                n/a          
+    tested cells 1028196, detections 1193, false alarms 1117 (367 in clutter), measured Pfa 1.09e-03
+    clutter_inside    15 / 15   detected (100.0%)
+    edge_in           31 / 31   detected (100.0%)
+    edge_out           0 / 31   detected (  0.0%)
+    noise             30 / 30   detected (100.0%)
+  Saved results.txt; timing -> C:\Builds\cfar-runs\exp\scratch.csv; quality -> C:\Builds\cfar-runs\exp\e6_clutter.csv

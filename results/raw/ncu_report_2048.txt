@@ -1,0 +1,423 @@
+==PROF== Connected to process 16444 (C:\Builds\cfar-gpu\cfar.exe)
+==PROF== Profiling "caNaiveKernel" - 0 (1/6): 0%....50%....100% - 10 passes
+==PROF== Profiling "caNaiveKernel" - 1 (2/6): 0%....50%....100% - 10 passes
+==PROF== Profiling "caTiledKernel" - 2 (3/6): 0%....50%....100% - 10 passes
+==PROF== Profiling "caTiledKernel" - 3 (4/6): 0%....50%....100% - 10 passes
+==PROF== Profiling "osKernel" - 4 (5/6): 0%....50%....100% - 10 passes
+==PROF== Profiling "osKernel" - 5 (6/6): 0%....50%....100% - 10 passes
+==PROF== Disconnected from process 16444
+Generated 2048 x 2048 'noise' map (seed 1, map 0, mu 1.000)
+  OpenMP threads: 16
+  Generation time: 9.97 ms
+  Targets planted: 0
+  Mean power (whole map, incl. targets): 1.0001
+  Min / max: 0.000000 / 15.069
+  Checksum: 0074f4df7f1e03f0
+  Saved: C:\Builds\cfar-runs\prof_run  (map.bin, map_db.bmp, truth.csv, config.txt)
+CFAR window: guard 1, training 4 -> 11x11, N = 112 training cells, Pfa 1.0e-03
+GPU: NVIDIA GeForce RTX 5070 Laptop GPU, 36 SMs, 7.9 GB, compute capability 12.0
+CA-CFAR  (alpha = 7.12523)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda         207.536    207.536   1.539 / 205.243 / 0.754              n/a          
+  tiled32      161.300    161.300   1.698 / 159.012 / 0.590              n/a          
+    tested cells 4153444, detections 4173, false alarms 4173 (0 in clutter), measured Pfa 1.00e-03
+OS-CFAR  (alpha = 5.27813, k = 84)
+  backend    median ms     min ms   GPU split H2D/kernel/D2H ms   mismatches   speedup
+  cuda         903.655    903.655   1.397 / 901.620 / 0.638              n/a          
+    tested cells 4153444, detections 4203, false alarms 4203 (0 in clutter), measured Pfa 1.01e-03
+  Saved results.txt; timing -> C:\Builds\cfar-runs\prof_run\timing.csv; quality -> C:\Builds\cfar-runs\prof_run\quality.csv
+[16444] cfar.exe@127.0.0.1
+  unnamed>::caNaiveKernel(const float *, unsigned char *, int, int, unnamed>::DevWindow, float, float) (128, 128, 1)x(16, 16, 1), Context 1, Stream 7, Device 0, CC 12.0
+    Section: GPU Speed Of Light Throughput
+    ----------------------- ----------- ------------
+    Metric Name             Metric Unit Metric Value
+    ----------------------- ----------- ------------
+    DRAM Frequency                  Ghz        10.81
+    SM Frequency                    Ghz         1.54
+    Elapsed Cycles                cycle    19,36,536
+    Memory Throughput                 %        47.22
+    DRAM Throughput                   %         3.86
+    Duration                         ms         1.26
+    L1/TEX Cache Throughput           %        47.41
+    L2 Cache Throughput               %         4.41
+    SM Active Cycles              cycle 19,27,873.22
+    Compute (SM) Throughput           %        84.74
+    ----------------------- ----------- ------------
+
+    INF   This workload is utilizing greater than 80.0% of the available compute or memory performance of this device.  
+          To further improve performance, work will likely need to be shifted from the most utilized to another unit.   
+          Start by analyzing workloads in the Compute Workload Analysis section.                                        
+
+    Section: Memory Workload Analysis
+    --------------------------------------- ----------- ------------
+    Metric Name                             Metric Unit Metric Value
+    --------------------------------------- ----------- ------------
+    Local Memory Spilling Requests                                 0
+    Local Memory Spilling Request Overhead            %            0
+    L2 Sector Promotion Misses                        %            0
+    Shared Memory Spilling Requests                                0
+    Shared Memory Spilling Request Overhead           %            0
+    Memory Throughput                           Gbyte/s        13.36
+    Mem Busy                                          %        45.92
+    Max Bandwidth                                     %        47.22
+    L1/TEX Hit Rate                                   %        97.73
+    L2 Persisting Size                            Mbyte         6.29
+    L2 Compression Success Rate                       %            0
+    L2 Compression Ratio                                           0
+    L2 Compression Input Sectors                 sector            0
+    L2 Hit Rate                                       %        71.47
+    Mem Pipes Busy                                    %        51.72
+    --------------------------------------- ----------- ------------
+
+    Section: Occupancy
+    ------------------------------- ----------- ------------
+    Metric Name                     Metric Unit Metric Value
+    ------------------------------- ----------- ------------
+    Max Active Clusters                 cluster            0
+    Max Cluster Size                      block            8
+    Overall GPU Occupancy                     %            0
+    Cluster Occupancy                         %            0
+    Block Limit Barriers                  block           24
+    Block Limit SM                        block           24
+    Block Limit Registers                 block            6
+    Block Limit Shared Mem                block           16
+    Block Limit Warps                     block            6
+    Theoretical Active Warps per SM        warp           48
+    Theoretical Occupancy                     %          100
+    Achieved Occupancy                        %        85.49
+    Achieved Active Warps Per SM           warp        41.04
+    ------------------------------- ----------- ------------
+
+    OPT   Est. Local Speedup: 14.51%                                                                                    
+          The difference between calculated theoretical (100.0%) and measured achieved occupancy (85.5%) can be the     
+          result of warp scheduling overheads or workload imbalances during the kernel execution. Load imbalances can   
+          occur between warps within a block as well as across blocks of the same kernel. See the CUDA Best Practices   
+          Guide (https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/index.html#occupancy) for more details on     
+          optimizing occupancy.                                                                                         
+
+  unnamed>::caNaiveKernel(const float *, unsigned char *, int, int, unnamed>::DevWindow, float, float) (128, 128, 1)x(16, 16, 1), Context 1, Stream 7, Device 0, CC 12.0
+    Section: GPU Speed Of Light Throughput
+    ----------------------- ----------- ------------
+    Metric Name             Metric Unit Metric Value
+    ----------------------- ----------- ------------
+    DRAM Frequency                  Ghz        11.99
+    SM Frequency                    Ghz         1.54
+    Elapsed Cycles                cycle    19,35,336
+    Memory Throughput                 %        47.25
+    DRAM Throughput                   %         6.94
+    Duration                         ms         1.26
+    L1/TEX Cache Throughput           %        47.42
+    L2 Cache Throughput               %         4.41
+    SM Active Cycles              cycle 19,27,286.42
+    Compute (SM) Throughput           %        84.79
+    ----------------------- ----------- ------------
+
+    INF   This workload is utilizing greater than 80.0% of the available compute or memory performance of this device.  
+          To further improve performance, work will likely need to be shifted from the most utilized to another unit.   
+          Start by analyzing workloads in the Compute Workload Analysis section.                                        
+
+    Section: Memory Workload Analysis
+    --------------------------------------- ----------- ------------
+    Metric Name                             Metric Unit Metric Value
+    --------------------------------------- ----------- ------------
+    Local Memory Spilling Requests                                 0
+    Local Memory Spilling Request Overhead            %            0
+    L2 Sector Promotion Misses                        %            0
+    Shared Memory Spilling Requests                                0
+    Shared Memory Spilling Request Overhead           %            0
+    Memory Throughput                           Gbyte/s        26.54
+    Mem Busy                                          %        45.94
+    Max Bandwidth                                     %        47.25
+    L1/TEX Hit Rate                                   %        97.73
+    L2 Persisting Size                            Mbyte         6.29
+    L2 Compression Success Rate                       %            0
+    L2 Compression Ratio                                           0
+    L2 Compression Input Sectors                 sector            0
+    L2 Hit Rate                                       %        71.44
+    Mem Pipes Busy                                    %        51.75
+    --------------------------------------- ----------- ------------
+
+    Section: Occupancy
+    ------------------------------- ----------- ------------
+    Metric Name                     Metric Unit Metric Value
+    ------------------------------- ----------- ------------
+    Max Active Clusters                 cluster            0
+    Max Cluster Size                      block            8
+    Overall GPU Occupancy                     %            0
+    Cluster Occupancy                         %            0
+    Block Limit Barriers                  block           24
+    Block Limit SM                        block           24
+    Block Limit Registers                 block            6
+    Block Limit Shared Mem                block           16
+    Block Limit Warps                     block            6
+    Theoretical Active Warps per SM        warp           48
+    Theoretical Occupancy                     %          100
+    Achieved Occupancy                        %        85.80
+    Achieved Active Warps Per SM           warp        41.19
+    ------------------------------- ----------- ------------
+
+    OPT   Est. Local Speedup: 14.2%                                                                                     
+          The difference between calculated theoretical (100.0%) and measured achieved occupancy (85.8%) can be the     
+          result of warp scheduling overheads or workload imbalances during the kernel execution. Load imbalances can   
+          occur between warps within a block as well as across blocks of the same kernel. See the CUDA Best Practices   
+          Guide (https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/index.html#occupancy) for more details on     
+          optimizing occupancy.                                                                                         
+
+  unnamed>::caTiledKernel(const float *, unsigned char *, int, int, unnamed>::DevWindow, float, float) (64, 256, 1)x(32, 8, 1), Context 1, Stream 7, Device 0, CC 12.0
+    Section: GPU Speed Of Light Throughput
+    ----------------------- ----------- ------------
+    Metric Name             Metric Unit Metric Value
+    ----------------------- ----------- ------------
+    DRAM Frequency                  Ghz        11.99
+    SM Frequency                    Ghz         1.54
+    Elapsed Cycles                cycle    14,16,610
+    Memory Throughput                 %        67.58
+    DRAM Throughput                   %         4.78
+    Duration                         us       920.29
+    L1/TEX Cache Throughput           %        67.91
+    L2 Cache Throughput               %         6.49
+    SM Active Cycles              cycle 14,09,013.14
+    Compute (SM) Throughput           %        95.85
+    ----------------------- ----------- ------------
+
+    INF   This workload is utilizing greater than 80.0% of the available compute or memory performance of this device.  
+          To further improve performance, work will likely need to be shifted from the most utilized to another unit.   
+          Start by analyzing workloads in the Compute Workload Analysis section.                                        
+
+    Section: Memory Workload Analysis
+    --------------------------------------- ----------- ------------
+    Metric Name                             Metric Unit Metric Value
+    --------------------------------------- ----------- ------------
+    Local Memory Spilling Requests                                 0
+    Local Memory Spilling Request Overhead            %            0
+    L2 Sector Promotion Misses                        %            0
+    Shared Memory Spilling Requests                                0
+    Shared Memory Spilling Request Overhead           %            0
+    Memory Throughput                           Gbyte/s        18.28
+    Mem Busy                                          %        34.87
+    Max Bandwidth                                     %        67.58
+    L1/TEX Hit Rate                                   %        17.14
+    L2 Persisting Size                            Mbyte         6.29
+    L2 Compression Success Rate                       %            0
+    L2 Compression Ratio                                           0
+    L2 Compression Input Sectors                 sector            0
+    L2 Hit Rate                                       %        70.07
+    Mem Pipes Busy                                    %        67.58
+    --------------------------------------- ----------- ------------
+
+    Section: Occupancy
+    ------------------------------- ----------- ------------
+    Metric Name                     Metric Unit Metric Value
+    ------------------------------- ----------- ------------
+    Max Active Clusters                 cluster            0
+    Max Cluster Size                      block            8
+    Overall GPU Occupancy                     %            0
+    Cluster Occupancy                         %            0
+    Block Limit Barriers                  block           24
+    Block Limit SM                        block           24
+    Block Limit Registers                 block            6
+    Block Limit Shared Mem                block           16
+    Block Limit Warps                     block            6
+    Theoretical Active Warps per SM        warp           48
+    Theoretical Occupancy                     %          100
+    Achieved Occupancy                        %        96.95
+    Achieved Active Warps Per SM           warp        46.53
+    ------------------------------- ----------- ------------
+
+  unnamed>::caTiledKernel(const float *, unsigned char *, int, int, unnamed>::DevWindow, float, float) (64, 256, 1)x(32, 8, 1), Context 1, Stream 7, Device 0, CC 12.0
+    Section: GPU Speed Of Light Throughput
+    ----------------------- ----------- ------------
+    Metric Name             Metric Unit Metric Value
+    ----------------------- ----------- ------------
+    DRAM Frequency                  Ghz        11.99
+    SM Frequency                    Ghz         1.54
+    Elapsed Cycles                cycle    14,16,020
+    Memory Throughput                 %        67.62
+    DRAM Throughput                   %        13.19
+    Duration                         us       920.32
+    L1/TEX Cache Throughput           %        67.90
+    L2 Cache Throughput               %         5.53
+    SM Active Cycles              cycle 14,09,228.36
+    Compute (SM) Throughput           %        95.91
+    ----------------------- ----------- ------------
+
+    INF   This workload is utilizing greater than 80.0% of the available compute or memory performance of this device.  
+          To further improve performance, work will likely need to be shifted from the most utilized to another unit.   
+          Start by analyzing workloads in the Compute Workload Analysis section.                                        
+
+    Section: Memory Workload Analysis
+    --------------------------------------- ----------- ------------
+    Metric Name                             Metric Unit Metric Value
+    --------------------------------------- ----------- ------------
+    Local Memory Spilling Requests                                 0
+    Local Memory Spilling Request Overhead            %            0
+    L2 Sector Promotion Misses                        %            0
+    Shared Memory Spilling Requests                                0
+    Shared Memory Spilling Request Overhead           %            0
+    Memory Throughput                           Gbyte/s        50.37
+    Mem Busy                                          %        34.89
+    Max Bandwidth                                     %        67.62
+    L1/TEX Hit Rate                                   %        17.31
+    L2 Persisting Size                            Mbyte         6.29
+    L2 Compression Success Rate                       %            0
+    L2 Compression Ratio                                           0
+    L2 Compression Input Sectors                 sector            0
+    L2 Hit Rate                                       %        69.82
+    Mem Pipes Busy                                    %        67.62
+    --------------------------------------- ----------- ------------
+
+    Section: Occupancy
+    ------------------------------- ----------- ------------
+    Metric Name                     Metric Unit Metric Value
+    ------------------------------- ----------- ------------
+    Max Active Clusters                 cluster            0
+    Max Cluster Size                      block            8
+    Overall GPU Occupancy                     %            0
+    Cluster Occupancy                         %            0
+    Block Limit Barriers                  block           24
+    Block Limit SM                        block           24
+    Block Limit Registers                 block            6
+    Block Limit Shared Mem                block           16
+    Block Limit Warps                     block            6
+    Theoretical Active Warps per SM        warp           48
+    Theoretical Occupancy                     %          100
+    Achieved Occupancy                        %        96.94
+    Achieved Active Warps Per SM           warp        46.53
+    ------------------------------- ----------- ------------
+
+  unnamed>::osKernel(const float *, unsigned char *, int, int, unnamed>::DevWindow, int, int, float) (128, 128, 1)x(16, 16, 1), Context 1, Stream 7, Device 0, CC 12.0
+    Section: GPU Speed Of Light Throughput
+    ----------------------- ----------- --------------
+    Metric Name             Metric Unit   Metric Value
+    ----------------------- ----------- --------------
+    DRAM Frequency                  Ghz          11.99
+    SM Frequency                    Ghz           1.54
+    Elapsed Cycles                cycle    6,07,70,557
+    Memory Throughput                 %          95.33
+    DRAM Throughput                   %          31.68
+    Duration                         ms          39.40
+    L1/TEX Cache Throughput           %          74.51
+    L2 Cache Throughput               %          95.33
+    SM Active Cycles              cycle 6,07,22,488.78
+    Compute (SM) Throughput           %          28.47
+    ----------------------- ----------- --------------
+
+    INF   This workload is utilizing greater than 80.0% of the available compute or memory performance of this device.  
+          To further improve performance, work will likely need to be shifted from the most utilized to another unit.   
+          Start by analyzing L2 (95.3% of peak) in the Memory Workload Analysis section.                                
+
+    Section: Memory Workload Analysis
+    --------------------------------------- ----------- ------------
+    Metric Name                             Metric Unit Metric Value
+    --------------------------------------- ----------- ------------
+    Local Memory Spilling Requests                                 0
+    Local Memory Spilling Request Overhead            %            0
+    L2 Sector Promotion Misses                        %            0
+    Shared Memory Spilling Requests                                0
+    Shared Memory Spilling Request Overhead           %            0
+    Memory Throughput                           Gbyte/s       121.55
+    Mem Busy                                          %        95.33
+    Max Bandwidth                                     %        86.02
+    L1/TEX Hit Rate                                   %         8.10
+    L2 Persisting Size                            Mbyte         6.29
+    L2 Compression Success Rate                       %            0
+    L2 Compression Ratio                                           0
+    L2 Compression Input Sectors                 sector            0
+    L2 Hit Rate                                       %        99.35
+    Mem Pipes Busy                                    %        21.30
+    --------------------------------------- ----------- ------------
+
+    Section: Occupancy
+    ------------------------------- ----------- ------------
+    Metric Name                     Metric Unit Metric Value
+    ------------------------------- ----------- ------------
+    Max Active Clusters                 cluster            0
+    Max Cluster Size                      block            8
+    Overall GPU Occupancy                     %            0
+    Cluster Occupancy                         %            0
+    Block Limit Barriers                  block           24
+    Block Limit SM                        block           24
+    Block Limit Registers                 block            6
+    Block Limit Shared Mem                block           16
+    Block Limit Warps                     block            6
+    Theoretical Active Warps per SM        warp           48
+    Theoretical Occupancy                     %          100
+    Achieved Occupancy                        %        87.31
+    Achieved Active Warps Per SM           warp        41.91
+    ------------------------------- ----------- ------------
+
+    OPT   Est. Local Speedup: 12.69%                                                                                    
+          The difference between calculated theoretical (100.0%) and measured achieved occupancy (87.3%) can be the     
+          result of warp scheduling overheads or workload imbalances during the kernel execution. Load imbalances can   
+          occur between warps within a block as well as across blocks of the same kernel. See the CUDA Best Practices   
+          Guide (https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/index.html#occupancy) for more details on     
+          optimizing occupancy.                                                                                         
+
+  unnamed>::osKernel(const float *, unsigned char *, int, int, unnamed>::DevWindow, int, int, float) (128, 128, 1)x(16, 16, 1), Context 1, Stream 7, Device 0, CC 12.0
+    Section: GPU Speed Of Light Throughput
+    ----------------------- ----------- --------------
+    Metric Name             Metric Unit   Metric Value
+    ----------------------- ----------- --------------
+    DRAM Frequency                  Ghz          11.99
+    SM Frequency                    Ghz           1.54
+    Elapsed Cycles                cycle    6,07,68,079
+    Memory Throughput                 %          95.34
+    DRAM Throughput                   %          31.65
+    Duration                         ms          39.40
+    L1/TEX Cache Throughput           %          74.61
+    L2 Cache Throughput               %          95.34
+    SM Active Cycles              cycle 6,06,58,008.50
+    Compute (SM) Throughput           %          28.47
+    ----------------------- ----------- --------------
+
+    INF   This workload is utilizing greater than 80.0% of the available compute or memory performance of this device.  
+          To further improve performance, work will likely need to be shifted from the most utilized to another unit.   
+          Start by analyzing L2 (95.3% of peak) in the Memory Workload Analysis section.                                
+
+    Section: Memory Workload Analysis
+    --------------------------------------- ----------- ------------
+    Metric Name                             Metric Unit Metric Value
+    --------------------------------------- ----------- ------------
+    Local Memory Spilling Requests                                 0
+    Local Memory Spilling Request Overhead            %            0
+    L2 Sector Promotion Misses                        %            0
+    Shared Memory Spilling Requests                                0
+    Shared Memory Spilling Request Overhead           %            0
+    Memory Throughput                           Gbyte/s       121.43
+    Mem Busy                                          %        95.34
+    Max Bandwidth                                     %        86.01
+    L1/TEX Hit Rate                                   %         8.10
+    L2 Persisting Size                            Mbyte         6.29
+    L2 Compression Success Rate                       %            0
+    L2 Compression Ratio                                           0
+    L2 Compression Input Sectors                 sector            0
+    L2 Hit Rate                                       %        99.26
+    Mem Pipes Busy                                    %        21.30
+    --------------------------------------- ----------- ------------
+
+    Section: Occupancy
+    ------------------------------- ----------- ------------
+    Metric Name                     Metric Unit Metric Value
+    ------------------------------- ----------- ------------
+    Max Active Clusters                 cluster            0
+    Max Cluster Size                      block            8
+    Overall GPU Occupancy                     %            0
+    Cluster Occupancy                         %            0
+    Block Limit Barriers                  block           24
+    Block Limit SM                        block           24
+    Block Limit Registers                 block            6
+    Block Limit Shared Mem                block           16
+    Block Limit Warps                     block            6
+    Theoretical Active Warps per SM        warp           48
+    Theoretical Occupancy                     %          100
+    Achieved Occupancy                        %        87.61
+    Achieved Active Warps Per SM           warp        42.05
+    ------------------------------- ----------- ------------
+
+    OPT   Est. Local Speedup: 12.39%                                                                                    
+          The difference between calculated theoretical (100.0%) and measured achieved occupancy (87.6%) can be the     
+          result of warp scheduling overheads or workload imbalances during the kernel execution. Load imbalances can   
+          occur between warps within a block as well as across blocks of the same kernel. See the CUDA Best Practices   
+          Guide (https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/index.html#occupancy) for more details on     
+          optimizing occupancy.                                                                                         
+
