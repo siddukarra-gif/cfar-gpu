@@ -1,7 +1,7 @@
 # GPU-Accelerated CFAR Target Detection
 
 CA-CFAR and OS-CFAR radar detection on synthetic range-Doppler maps, written in C++20 with OpenMP and CUDA.
-All four implementations (sequential, OpenMP, CUDA, and shared-memory tiled CUDA) produce **bit-identical** detection masks, so the speedups compare like with like.
+The test suite compares OpenMP and CUDA detection masks against a sequential C++ reference. Shared-memory tiling applies to CA-CFAR.
 
 Graduate project for *Parallel and Heterogeneous Computing*, University of Houston, Fall 2026. Author: Karra Sai Siddartha.
 
@@ -31,7 +31,7 @@ Alpha is calibrated analytically for exponential noise, so the measured false-al
 | CUDA | 2.25 ms (86x) | 40.8 ms (108x) |
 | CUDA, shared-memory tiled | 2.12 ms (91x) | n/a |
 
-- **GPU vs CPU:** the GPU wins at every size from 256² to 8192². For CA, about 70% of the GPU time is spent copying data over PCIe. For OS, 95% is spent in the kernel.
+- **GPU vs CPU:** CUDA was faster than OpenMP in the recorded scaling runs. At 8192², the sequential baseline was omitted and `mismatches = -1` means the reference comparison was skipped. For CA, about 70% of the GPU time is spent copying data over PCIe. For OS, 95% is spent in the kernel.
 - **Tiling:** shared memory makes the CA kernel 8-33% faster. Nsight Compute shows why the gain is modest: the naive kernel already hits 97.7% in L1.
 - **OS bottleneck:** the OS kernel is limited by L2 traffic (95% of peak), caused by a 512-byte per-thread scratch array.
 - **Quality:** the measured false-alarm rate is within about 2% of the design value. With a strong target 2-5 cells away, CA finds 0.16% of the weak targets and OS finds 100%.
@@ -113,7 +113,7 @@ scripts\profile_nsys.bat                             :: Nsight Systems (administ
 
 The report itself is generated from `docs/report/build_report.js` (Node.js with the `docx` package). `docs/report/make_report.sh` builds it twice so the table of contents gets real page numbers (needs LibreOffice and poppler).
 
-The experiments cover map-size scaling, OpenMP thread scaling, false-alarm calibration, detection vs SNR, masking distance and clutter strength. Every setting uses fixed seeds, so the numbers can be reproduced exactly.
+The experiments cover map-size scaling, OpenMP thread scaling, false-alarm calibration, detection vs SNR, masking distance and clutter strength. Fixed seeds reproduce the inputs. Timings depend on hardware, software and system load.
 
 Profiling used three tools: Nsight Compute for kernel metrics (`results/raw/ncu_report_2048.txt`), Nsight Systems for the CPU/GPU timeline (`fig08_nsys_timeline.png`), and the Visual Studio CPU Usage profiler on a RelWithDebInfo build for the CPU hot paths, flame graph and hottest source line (`fig09_vs_cpu_usage_summary.png`, `fig10_vs_flame_graph.png`, `fig11_vs_hot_path_source_line.png`). On the CPU, about 63% of samples are inside `std::nth_element`, the OS-CFAR selection step.
 
@@ -125,7 +125,7 @@ Every backend must return exactly the same mask as the sequential reference. To 
 - alpha is computed once in double precision and passed to every backend as the same float;
 - the GPU multiplies use `__fmul_rn`, and fast-math is not used anywhere.
 
-The tests cover the following, and all pass with zero mismatched cells:
+The original test runs passed 87 CPU and 57 GPU checks. These checks are separate from the scaling benchmarks. The suite covers the following cases:
 
 - calibration against independently computed values, and its 95% confidence intervals contain the design Pfa in all six cases;
 - a hand-worked 3 x 3 example;
