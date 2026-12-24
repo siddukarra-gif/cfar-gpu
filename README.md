@@ -31,7 +31,9 @@ Alpha is calibrated analytically for exponential noise, so the measured false-al
 | CUDA | 2.25 ms (86x) | 40.8 ms (108x) |
 | CUDA, shared-memory tiled | 2.12 ms (91x) | n/a |
 
-- **GPU vs CPU:** CUDA was faster than OpenMP in the recorded scaling runs. At 8192², the sequential baseline was omitted and `mismatches = -1` means the reference comparison was skipped. For CA, about 70% of the GPU time is spent copying data over PCIe. For OS, 95% is spent in the kernel.
+- **GPU vs CPU:** CUDA was faster than OpenMP in the recorded scaling runs. At 8192², the sequential baseline was omitted and `mismatches = -1` means the reference comparison was skipped. At 2048², transfers account for roughly 65% of tiled32 CA time. The OS kernel accounts for about 95% of OS time.
+- **Timing scope:** GPU timings cover input transfer, kernel and mask transfer. CPU timings use a host clock. Neither measures the full radar pipeline. The table uses five timed repetitions after warm-up. See [E1 measurements](results/raw/e1_scaling.csv).
+- **Two different tiling measurements:** In the separate [Nsight Systems trace](results/raw/nsys_stats_2048.txt), mean CA kernel time fell from 0.7603 to 0.5564 ms (~27%, four launches each). In the 2048² E1 run, median kernel time fell from 0.8920 to 0.7271 ms (~18.5%, tiled32). Including transfers, E1 median time fell from 2.2506 to 2.1153 ms (~6%).
 - **Tiling:** shared memory makes the CA kernel 8-33% faster. Nsight Compute shows why the gain is modest: the naive kernel already hits 97.7% in L1.
 - **OS bottleneck:** the OS kernel is limited by L2 traffic (95% of peak), caused by a 512-byte per-thread scratch array.
 - **Quality:** the measured false-alarm rate is within about 2% of the design value. With a strong target 2-5 cells away, CA finds 0.16% of the weak targets and OS finds 100%.
